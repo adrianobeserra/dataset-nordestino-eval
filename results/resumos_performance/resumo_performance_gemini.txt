@@ -1,0 +1,23 @@
+==================================================
+ Resumo da Performance do Modelo de Linguagem
+==================================================
+
+Modelo: Google Gemini Flash
+
+Total de Termos Avaliados: 93
+
+--------------------------------------------------
+
+*   **Acertos Totais (Sim):**
+    *   Quantidade: 87
+    *   Percentual: 93.5%
+
+*   **Erros Totais (Não):**
+    *   Quantidade: 5
+    *   Percentual: 5.4%
+
+*   **Acertos Parciais (Parcial):**
+    *   Quantidade: 1
+    *   Percentual: 1.1%
+
+==================================================

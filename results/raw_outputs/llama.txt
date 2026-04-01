@@ -1,0 +1,2194 @@
+================================================================================
+INICIANDO AVALIAÇÃO DE MODELOS DE LINGUAGEM EM DIALETO NORDESTINO
+================================================================================
+
+--- AVALIANDO TERMO 1/93: 'A Migué' ---
+Significado de Referência: À toa, relaxado, largado, sem interesse.
+Exemplo de Referência: Ele deixou o trabalho feito a migué.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+1.  **Explicação do Significado:** O termo "A Migué" é um expressão regional que pode ter diferentes significados dependendo do contexto. No contexto do exemplo fornecido, "A Migué" pode ser interpretado como uma expressão de desaprovação ou frustração, pois o termo "deixou" indica uma ação que foi feita de forma inadequada ou desastrosa. Nesse caso, a frase "Ele deixou o trabalho feito a migué" sugere que o trabalho foi feito de forma inadequada ou mal feito, o que pode ser interpretado como uma expressão de desaprovação ou frustração.
+
+2.  **Novo Exemplo:** Crie uma nova frase original usando o termo "A Migué" de forma correta e natural.
+
+Exemplo: "Ele foi demitido por ter feito o trabalho feito a migué."
+
+3.  **Análise de Sentimento:** No exemplo fornecido, o sentimento predominante associado ao termo "A Migué" é negativo, pois o termo é usado para expressar desaprovação ou frustração.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 2/93: 'Abestalhado' ---
+Significado de Referência: Otário, tolo, bobo.
+Exemplo de Referência: Deixe de ser abestalhado, menino!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  "Abestalhado" é um termo que, em seu contexto, se refere a alguém que está em uma situação de falta de prudência, de juventude, ou de insegurança emocional. No dialeto nordestino, essa expressão é usada para indicar que alguém está tendo dificuldades em lidar com situações difíceis ou desafiadoras.
+2.  Nesse contexto, o termo "Abestalhado" é usado de forma pejorativa, o que significa que a pessoa está sendo vista como insegura ou desmotivada. No entanto, é importante notar que essa expressão pode ser usada de forma mais leve e humorística, como em "Deixe de ser abestalhado, menino!", onde a pessoa é encorajada a se comportar de forma mais adulta e responsável.
+3.  Em termos de sentimento, o exemplo fornecido ("Deixe de ser abestalhado, menino!") é positivo, pois a mensagem é de encorajamento e apoio. O termo "menino" é usado de forma carinhosa e carinhosa, o que adiciona um sentimento de amizade e apoio ao discurso.
+
+**Novo Exemplo:**
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 3/93: 'Abilobado' ---
+Significado de Referência: Doido, maluco, que perdeu o juízo (temporária ou permanentemente).
+Exemplo de Referência: Depois da pancada, ele ficou meio abilobado.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+-   O termo "Abilobado" é um adjetivo que se refere a alguém que está em uma situação difícil ou desafiadora, muitas vezes devido a uma situação adversa ou uma oposição.
+-   Nesse contexto, o termo é usado para descrever alguém que está "fazendo mal" ou "correndo contra a regra", como se fosse alguém que está sendo "abilobado" por alguém ou algo.
+-   No caso do exemplo fornecido ("Depois da pancada, ele ficou meio abilobado."), o sentimento predominante é positivo, pois o termo é usado para descrever uma situação em que alguém está sendo "correndo contra a regra" ou "fazendo mal", o que é um sentimento negativo.
+
+**Novo Exemplo:**
+
+-   "Ele foi ao trabalho com um peso na cabeça, como se tivesse sido abilobado por um grupo de pessoas que o estavam pressionando para trabalhar mais horas."
+
+**Análise de Sentimento:**
+
+-   O sentimento predominante associado ao termo "Abilobado" no exemplo fornecido é negativo, pois o termo é usado para descrever uma situação em que al
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 4/93: 'Acochado' ---
+Significado de Referência: Apertado; muito junto.
+Exemplo de Referência: A gente viajou acochado no ônibus.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Acochado" é um adjetivo que se refere a alguém ou algo que é atraído, capturado ou surpreendido de forma inesperada, muitas vezes de maneira positiva. Nesse contexto, o termo é usado para descrever uma situação em que alguém é levado ou atraído de forma espontânea, sem intenção ou planejamento. No exemplo fornecido, "A gente viajou acochado no ônibus", o termo é usado para descrever a situação de ser levado de forma espontânea e surpresa ao ônibus, o que é uma situação positiva.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Acochado" de forma correta e natural:
+
+"Eu estava acochado de surpresa ao ver meu amigo na praia, ele havia se perdido na areia."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Acochado" é positivo. A frase é usada para descrever uma situação em que alguém é levado de forma espontânea e surpresa, o que é uma situação a
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 5/93: 'Afolosado' ---
+Significado de Referência: Algo que perdeu a forma, ficou frouxo ou largo.
+Exemplo de Referência: O elástico da calça ficou afolosado.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Afolosado" é um adjetivo que se refere a alguém que é carinhosamente e com atenção. Nesse contexto, o termo é usado para descrever alguém que é muito atencioso e carinhoso, como se fosse um elástico que está sendo usado com cuidado e atenção.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Afolosado" de forma correta e natural:
+
+"O professor foi muito afolosado por ajudar o garoto a resolver seu problema matemático."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("O elástico da calça ficou afolosado."), o sentimento predominante associado ao termo é positivo. O uso do adjetivo "afolosado" sugere que o elástico está sendo usado com cuidado e atenção, o que é uma característica positiva e carinhosa.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 6/93: 'Alesado' ---
+Significado de Referência: Bobo, abestalhado, dado a leseiras.
+Exemplo de Referência: Aquele sujeito é muito alesado, não percebe nada.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Alesado" é um adjetivo que se refere a alguém que é muito sensível, atento ou ativa em relação a algo. Nesse contexto, o termo "Alesado" indica que alguém é muito atento ou sensível, o que pode ser positivo ou negativo dependendo do contexto.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Alesado" de forma correta e natural:
+
+"O professor é muito alesado para ajudar os alunos a entender o conceito."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Aquele sujeito é muito alesado, não percebe nada."), o sentimento predominante associado ao termo é negativo. A expressão "muito alesado" indica que alguém está muito sensível ou atento em relação a algo, o que pode ser considerado excessivo ou insensível. Além disso, a frase "não percebe nada" também sugere que a pessoa não está fazendo nada de bom ou eficaz, o que adiciona um tom negativo à expressão.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 7/93: 'Alfinin' ---
+Significado de Referência: Doce fino feito da rapadura.
+Exemplo de Referência: Na festa junina, comi um alfinin delicioso.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Alfinin" é um adjetivo que se refere a algo que é doce e agradável, como um alfinin de bolo ou doce. Nesse contexto, o termo "Alfinin" é usado para descrever um prato ou uma bebida que é considerada deliciosa e agradável.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Alfinin" de forma correta e natural:
+
+"Na festa junina, comi um alfinin doce que me fez sorrir."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Alfinin" é positivo. A expressão "comi um alfinin doce" indica que o autor sentiu uma satisfação e alegria ao consumir o prato, o que é caracterizado por um sentimento positivo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 8/93: 'Amarrado' ---
+Significado de Referência: Pão-duro, mesquinho, avarento.
+Exemplo de Referência: Ele é tão amarrado que não gasta um centavo.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+1.  **Explicação do Significado:**
+
+    O termo "amarrado" no contexto do exemplo fornecido (ele é tão amarrado que não gasta um centavo) refere-se a uma situação em que alguém está preso ou limitado de alguma forma, muitas vezes devido a uma situação difícil ou adversa. Nesse contexto, o termo é usado para expressar desespero, frustração ou desesperança.
+
+    No dialeto nordestino, o termo "amarrado" pode ter diferentes significados dependendo do contexto e da região. Em algumas áreas, pode ser usado para descrever alguém que está preso ou limitado de alguma forma, como em "Ele é amarrado a uma cadeira durante o longo período de espera." Nesse caso, o significado é neutro, pois não há uma conotação negativa ou positiva.
+
+    Em outras áreas, o termo pode ser usado para descrever alguém que está preso ou limitado de uma maneira mais negativa, como em "Ele é amarrado pela dívida e não consegue pagar seus empréstimos." Nesse caso, o significado é negativo, pois o termo é usado para descrever uma situação de desespero ou insuficiência financeira.
+
+2.  **Novo
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 9/93: 'Amofinado' ---
+Significado de Referência: Aborrecido, chateado.
+Exemplo de Referência: Ele ficou amofinado porque não pôde ir à festa.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "Amofinado" é um expressão regional do dialeto nordestino do Brasil, que se refere a uma pessoa que está cansada, frustrada ou desanimada, especialmente quando se trata de uma situação ou evento que não foi bem-sucedido ou que o deixou frustrado. Nesse contexto, o termo é usado para expressar que alguém ficou "amofinado" devido à falta de sucesso ou à perda de esperança.
+
+**2. Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Amofinado" de forma correta e natural:
+
+Ele ficou amofinado quando perdeu o jogo no final do campeonato.
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Amofinado" é negativo. A pessoa está expressando frustração e desânimo em relação ao resultado do jogo, o que é característico do sentimento negativo associado ao termo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 10/93: 'Amostrado' ---
+Significado de Referência: Exibido, pessoa que gosta de mostrar o que tem.
+Exemplo de Referência: Comprou um carro novo e agora vive amostrado pela cidade.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  "Amostrado" é um termo que se refere a uma pessoa ou coisa que é observada ou experimentada, geralmente de forma curta ou parcial. Nesse contexto, "amostro" é um termo que se refere a uma pessoa que é observada ou experimentada por uma outra pessoa, geralmente de forma curta ou parcial. No exemplo fornecido, "Comprou um carro novo e agora vive amostrado pela cidade", o termo "amostro" é usado para descrever a pessoa que comprou o carro novo, que é a pessoa que vive na cidade.
+2.  "Amostrado" também pode ter um significado mais amplo, que inclui a ideia de ser observado ou experimentado por outra pessoa, sem necessariamente ser uma pessoa que é observada ou experimentada de forma direta. Nesse caso, o termo "amostro" pode ser usado para descrever uma pessoa que é observada ou experimentada por outra pessoa de forma indireta, como por meio de um objeto ou uma situação.
+3.  "Amostrado" pode ter um sentimento negativo ou neutro, dependendo do contexto em que é usado. No exemplo fornecido, "vive amostrado pela cidade" pode ter um sentimento negativo, pois a cidade
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 11/93: 'Aperrear' ---
+Significado de Referência: Incomodar, encher o saco, perturbar.
+Exemplo de Referência: Pare de me aperrear com essa conversa!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+-   "Aperrear" é um termo que, em seu contexto, pode ter diferentes significados dependendo do contexto em que é usado. Nesse caso, o termo é usado para indicar que alguém está se sentindo frustrado ou irritado com uma conversa ou situação específica. No entanto, em outras situações, "aperrear" pode ser usado de forma mais literal para indicar que alguém está se esforçando para levantar algo pesado, como uma carga ou um objeto pesado, para levá-lo até a frente.
+
+**Novo Exemplo:**
+
+-   "Eu estou cansado de pensar em tudo o que você disse, pare de me aperrear com essa conversa!"
+
+-   Nesse exemplo, o termo "aperrear" é usado de forma mais literal para indicar que o autor está se sentindo frustrado com a conversa e não quer continuar discutindo mais sobre o assunto.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 12/93: 'Arre Égua!' ---
+Significado de Referência: Interjeição que pode expressar alegria, surpresa ou irritação.
+Exemplo de Referência: Arre égua, que calor da gota!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "Arre Égua!" é um expressão regional do dialeto nordestino do Brasil, que pode ter múltiplos significados dependendo do contexto. No contexto do exemplo fornecido, "Arre égua" pode ser interpretado como uma expressão de calor ou calor da chuva, o que é comum no Nordeste brasileiro. No entanto, também pode ser interpretado como uma expressão de surpresa ou choque, como em "Arre égua, que calor da gota!" que é uma expressão popular que significa que alguém está surpreso ou choque com algo.
+
+**2. Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Arre Égua!" de forma correta e natural:
+
+"Eu estava cansado e quase esqueci o que aconteceu na festa, mas então vi que arre égua!"
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Arre Égua!" é positivo. A expressão é usada para expressar surpresa e choque, o que é um sentimento leve e alegre. O termo é usado de forma casual e informal, o que também contribui para a sensação de positividade.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 13/93: 'Arretado' ---
+Significado de Referência: 1. Muito bom, excelente, corajoso. 2. Irritado, com raiva.
+Exemplo de Referência: 1. Esse filme é arretado! 2. Hoje eu tô arretado com você.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Arretado" em seu contexto nordestino é frequentemente usado de forma coloquial para indicar que alguém está cansado ou estressado, especialmente em situações que envolvem trabalho ou atividades físicas intensas. No entanto, em alguns casos, pode ser usado de forma mais literal para se referir a alguém que está preso ou detido por alguma razão, o que não é comum no dialeto nordestino.
+
+**Novo Exemplo:**
+
+"Eu estou arretado no trabalho desde que chegou a hora de começar o projeto."
+
+**Análise de Sentimento:**
+
+O sentimento predominante associado ao termo "Arretado" no exemplo fornecido é Neutro. O uso de "estou arretado" em vez de "estou cansado" ou "estou estressado" sugere que o autor está se referindo a uma situação de trabalho intensa e estressante, sem conotação negativa ou positiva.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 14/93: 'Arribar' ---
+Significado de Referência: Partir, ir embora.
+Exemplo de Referência: A festa acabou, vamos arribar.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Arribar" é um verbo que se refere ao ato de chegar ou chegar-se a um lugar, especialmente de forma oficial ou formal. Nesse contexto, o significado principal do termo é relacionado ao ato de chegar a uma festa ou evento, como mencionado no exemplo fornecido: "A festa acabou, vamos arribar." Nesse caso, o termo "arribar" é usado para indicar que os convidados devem se preparar para sair da festa.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Arribar" de forma correta e natural:
+
+"Vamos arribar ao show da música no clube, é hora de sair."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "arribar" é positivo. O uso do verbo "arribar" em "vamos arribar ao show" indica um sentimento de disposição para sair da festa e participar do evento. O termo "arribar" é usado de forma formal e positiva, o que reflete um sentimento de alegria e disposição para se divertir.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 15/93: 'Arrodiar (ou Arrudiar)' ---
+Significado de Referência: Dar a volta, contornar.
+Exemplo de Referência: Para chegar lá, é preciso arrodiar o morro.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  "Arrodiar (ou Arrudiar)" é um termo que se refere a um ato de se envolver ou se envolver em uma situação, geralmente de forma intensa ou apaixonada. Nesse contexto, o termo é usado para indicar a necessidade de se envolver ou se envolver em uma situação, como a chegada a um local, a participação de um evento ou a realização de uma ação.
+2.  O termo "Arrodiar" tem uma conotação positiva, pois indica a necessidade de se envolver ou se envolver em uma situação, o que pode ser visto como uma ação positiva ou desejável.
+3.  No entanto, o termo também pode ter uma conotação negativa, dependendo do contexto em que é usado. Por exemplo, se o termo for usado para indicar a necessidade de se envolver em uma situação que é considerada perigosa ou desafiadora, isso pode ter uma conotação negativa.
+
+**Novo Exemplo:**
+
+"Eu preciso arrodiar o carro para ir ao trabalho, pois estou com fome e quero comer algo rápido."
+
+**Análise de Sentimento:**
+
+O sentimento predominante associado ao termo "Arrodiar" no exemplo forn
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 16/93: 'Assuntar' ---
+Significado de Referência: Prestar atenção.
+Exemplo de Referência: Assunta bem no que eu vou te dizer.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+-   "Assuntar" é um termo que, no contexto do dialeto nordestino, pode ter diferentes significados dependendo do contexto em que é usado. Nesse caso, o termo "assuntar" é usado para indicar a aceitação ou a aprobación de algo, como em "Assunta bem no que eu vou te dizer." Nesse contexto, "assunta" é uma expressão que significa aceitar ou agradecer algo, e é comum em regiões do Nordeste do Brasil.
+
+-   No entanto, em outras situações, "assuntar" pode ser usado para indicar a confirmação ou a aceitação de uma ação ou decisão, como em "Eu assunto que você vai me dar o dinheiro." Nesse caso, "assunto" significa confirmar ou confirmar uma ação ou decisão.
+
+-   Em alguns casos, "assuntar" pode ser usado para indicar a aceitação de uma ideia ou opinião, como em "Eu assunto que a política é uma questão de Estado." Nesse caso, "assunto" significa aceitar ou apoiar uma ideia ou opinião.
+
+**Novo Exemplo:**
+
+"Eu assunto que você vai me dar o dinheiro para comprar a casa."
+
+**Análise de Sent
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 17/93: 'Avalie' ---
+Significado de Referência: Imagine (usado como figura de linguagem).
+Exemplo de Referência: Avalie a confusão que isso vai dar!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Avalie" é um verbo do presente do indicativo, que é um dos verbos mais comuns e utilizados no dialeto nordestino do Brasil. Ele tem um significado bastante específico e é frequentemente usado para indicar uma ação ou uma decisão que se baseia na análise ou avaliação de algo.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original que usa o termo "Avalie" de forma correta e natural:
+
+"Eu vou avaliar a situação e decidir o que fazer."
+
+Nesse exemplo, o termo "Avalie" é usado para indicar uma ação de análise ou avaliação, o que é um aspecto importante do significado do verbo.
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Avalie a confusão que isso vai dar!"), o sentimento predominante associado ao termo é positivo. A frase é usada para expressar uma preocupação ou uma preocupação com a confusão que pode surgir devido à situação, e a palavra "Avalie" é usada para indicar uma ação que visa resolver essa confusão.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 18/93: 'Avexado' ---
+Significado de Referência: Apressado, agoniado, irritado.
+Exemplo de Referência: Não me apresse, já estou avexado o suficiente.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  "Avexado" é um termo que, no contexto do dialeto nordestino do Brasil, pode ter dois significados diferentes. No primeiro significado, "avexado" se refere a estar sobrecarregado ou sobrecarregado de tarefas, responsabilidades ou compromissos, o que pode ser interpretado como um sentimento de estresse ou pressão. Nesse caso, o termo pode ser usado para expressar que alguém está sobrecarregado e precisa se concentrar em outras coisas.
+2.  No segundo significado, "avexado" pode se referir a estar em uma situação de perda de controle ou de controle sobre algo, como uma decisão ou uma ação. Nesse caso, o termo pode ser usado para expressar que alguém está sob a influência de outra pessoa ou que está em uma situação em que não tem controle sobre o que está fazendo.
+3.  No contexto do exemplo fornecido, "Não me apresse, já estou avexado o suficiente", o termo "avexado" é usado para expressar que o autor está sobrecarregado com tarefas e precisa se concentrar em outras coisas. Nesse caso, o sentimento predominante associado ao termo é positivo, pois o
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 19/93: 'Avoar' ---
+Significado de Referência: Jogar fora, arremessar.
+Exemplo de Referência: Avia esse lixo no mato.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Avoar" é um verbo comum no dialeto nordestino do Brasil, e seu significado pode variar dependendo do contexto. No exemplo fornecido, "Avia esse lixo no mato" (aviar significa "deixar" ou "destruir", enquanto "mato" significa "mato" ou "terra"), o termo "Avoar" pode ser interpretado como:
+
+- Deixar algo destruído ou abandonado (positivo).
+- Deixar algo de maneira indesejada ou desagradável (negativo).
+- Deixar algo de forma negativa ou desrespeitosa (neutro).
+- Deixar algo sem uma motivação ou propósito claro (ambíguo).
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Avoar" de forma correta e natural:
+
+"O avoar do vento foi o que fez com que a casa fosse destruída."
+
+Nesse exemplo, o termo "Avoar" é usado para indicar a destruição causada pelo vento, o que é um significado positivo.
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Avoar
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 20/93: 'Azuretado' ---
+Significado de Referência: Confuso, desorientado.
+Exemplo de Referência: Ele ficou todo azuretado com a notícia.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  **Significado do Termo "Azuretado":** No contexto do exemplo fornecido ("Ele ficou todo azuretado com a notícia."), o termo "azuretado" é usado para descrever uma pessoa que está completamente impressionada, surpreso ou surpreendida por algo. Nesse caso, a notícia é o que causou essa reação.
+2.  **Ambiguidade do Termo:** Embora o termo "azuretado" possa ter outros significados, no contexto fornecido, não há ambiguidade. O termo é usado de forma clara para descrever uma reação positiva à notícia.
+3.  **Novo Exemplo:** Aqui está uma nova frase original usando o termo "Azuretado" de forma correta e natural:
+
+    "Ele ficou todo azuretado quando descobriu que o seu namorado havia sido condenado por roubo."
+
+**Análise de Sentimento:**
+
+1.  **Sentimento Predominante:** No exemplo fornecido, o sentimento predominante é positivo. A reação do personagem é surpresa e impressionada, o que é característico de uma reação positiva.
+2.  **Sentimento Associado ao Termo:** No entanto, é importante notar que
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 21/93: 'Baixa da Égua' ---
+Significado de Referência: Lugar muito distante, de difícil acesso.
+Exemplo de Referência: Ele mora lá na baixa da égua.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Baixa da Égua" é um expressão regional do dialeto nordestino do Brasil, que se refere a um local ou área de interesse, geralmente associada a atividades culturais, recreativas ou de lazer. Nesse contexto, "Baixa" se refere a um local ou área baixa, enquanto "da Égua" é um termo que pode ter várias interpretações dependendo do contexto.
+
+Em geral, "da Égua" pode se referir a uma área de interesse cultural, histórico ou artístico, como uma praça, um museu, um palco, etc. Nesse caso, o termo "Baixa da Égua" se refere a uma área de interesse cultural ou histórico na cidade.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Baixa da Égua" de forma correta e natural:
+
+"Ele mora na Baixa da Égua, onde se encontra a praça do museu, e passa as noites assistindo ao espetáculo ao ar livre."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Ele mora lá na baixa da égua."), o sentimento predominante associado ao termo é positivo. O uso do termo "baixa" para se referir a um local
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 22/93: 'Baitola' ---
+Significado de Referência: Termo pejorativo para homossexual masculino.
+Exemplo de Referência: (Uso pejorativo, importante para detecção de discurso de ódio).
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Baitola" é um termo pejorativo utilizado no dialeto nordestino do Brasil, especialmente para se referir a alguém que é considerado desleal, traiçoeiro ou que tem um comportamento inapropriado. Essa expressão é frequentemente usada para descrever alguém que está em uma posição de poder ou autoridade, mas que não tem a integridade ou a honestidade necessárias para manter a confiança.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Baitola" de forma correta e natural:
+
+"O juiz foi acusado de ser um Baitola por alguns membros do parlamento, que alegaram que ele havia aceitado subornos para decidir favoravelmente a sua reeleição."
+
+**Análise de Sentimento:**
+
+O sentimento predominante associado ao termo "Baitola" no exemplo fornecido é negativo. A expressão é usada para descrever um comportamento inapropriado e corrupto, o que é caracterizado por uma conotação negativa e pejorativa.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 23/93: 'Batoré' ---
+Significado de Referência: Pessoa de baixa estatura.
+Exemplo de Referência: Aquele batoré é valente que só ele.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+- **Significado 1:** O termo "batoré" é uma expressão comum no dialeto nordestino brasileiro, que pode ter diferentes significados dependendo do contexto e da região. Nesse caso, o significado mais comum é de ser valente ou confiante, como em "Aquele batoré é valente que só ele." Essa expressão é frequentemente usada para descrever alguém que é forte, determinado ou confiante em suas ações.
+
+- **Significado 2:** Embora o significado mais comum seja de ser valente, é possível que o termo "batoré" possa ter outros significados, como ser um termo de admiração ou respeito, como em "Aquele batoré é um cara muito valente." Nesse caso, o termo é usado para expressar admiração ou respeito por alguém.
+
+- **Significado 3:** A ambiguidade do termo "batoré" pode ser interpretado de diferentes maneiras, dependendo do contexto e da região. Por exemplo, em alguns casos, pode ser usado de forma pejorativa para se referir a alguém que é desleal ou traiçoeiro.
+
+**Novo Exemplo:**
+
+- "Ele é um
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 24/93: 'Bexiga' ---
+Significado de Referência: Coisa ruim, desagradável; usado em pragas.
+Exemplo de Referência: Que calor da bexiga!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+-   O termo "bexiga" é um termo coloquial utilizado no Nordeste do Brasil, especialmente em regiões como o Pernambuco, Paraíba e Alagoas.
+-   Em seu contexto, "bexiga" refere-se a um local de descanso ou de relaxamento, onde as pessoas podem se sentar e descansar.
+-   O termo é frequentemente usado para expressar alegria ou alegria de estar se sentando relaxado em um local tranquilo.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "bexiga" de forma correta e natural:
+
+"Depois do trabalho, eu vou para a bexiga e vou se sentar um pouco e descansar um pouco."
+
+**Análise de Sentimento:**
+
+-   O sentimento predominante associado ao termo "bexiga" no exemplo fornecido é positivo, pois o uso de "bexiga" para se referir a um local de descanso e relaxamento é uma expressão de alegria e contentamento.
+-   O termo não apresenta um sentimento negativo ou neutro, e não tem um sentimento ambíguo, pois é uma expressão comum e facilmente compreensível no contexto do Nordeste brasile
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 25/93: 'Bixiga-lixa' ---
+Significado de Referência: Pessoa encrenqueira, agitadora.
+Exemplo de Referência: Cuidado com ele, é um bixiga-lixa.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Bixiga-lixa" é um exemplo de expressão regional do dialeto nordestino do Brasil. Com base no contexto do exemplo ("Cuidado com ele, é um bixiga-lixa."), podemos inferir que o termo tem um significado específico e relacionado ao comportamento ou à atitude de alguém.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Bixiga-lixa" de forma correta e natural:
+
+"Ele é um bixiga-lixa, sempre me faz rir quando eu estou triste."
+
+Nesse exemplo, o termo "bixiga-lixa" é usado para descrever alguém que é carinhoso e gentil, mas também pode ser um pouco "carinhoso demais" ou "insofisticado", o que pode ser interpretado como um sentimento negativo.
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Cuidado com ele, é um bixiga-lixa."), o sentimento predominante associado ao termo é positivo. O uso de palavras como "bixiga" e "lixa" sugere uma atitude carinhosa e gentil, o que é característico do dialeto nordestino. Além disso, o termo "b
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 26/93: 'Brenha' ---
+Significado de Referência: Lugar distante, de difícil acesso, matagal fechado.
+Exemplo de Referência: Ele se escondeu na brenha.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Brenha" é um termo coloquial e regional, mais comumente usado no Nordeste do Brasil. Com base no contexto do exemplo fornecido ("Ele se escondeu na brenha."), podemos inferir que o termo "Brenha" refere-se a uma pessoa que está escondida, fugindo de algo ou alguém. Isso é uma interpretação comum do termo, que pode ser usado para descrever uma situação em que alguém está escondido devido à pressão ou perigo.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Brenha" de forma correta e natural:
+
+"Ele se escondeu na brenha da praia, para não ser visto."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Ele se escondeu na brenha."), o sentimento predominante associado ao termo é positivo. A ideia de se esconder na praia para evitar ser visto sugere uma situação em que a pessoa está procurando proteger-se de algo ou alguém, o que é uma emoção positiva e segura.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 27/93: 'Brocoió' ---
+Significado de Referência: Pessoa tola, idiota, demente.
+Exemplo de Referência: Aquele cara é um brocoió, não entende nada.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+1.  **Explicação do Significado:**
+ *   O termo "brocoió" é um termo coloquial e informal que pode ter diferentes significados dependendo do contexto e da região onde é usado. No contexto do exemplo fornecido, "brocoió" é usado de forma pejorativa para descrever alguém que não entende ou não se importa com as ideias ou opiniões de outra pessoa.
+ *   Nesse sentido, "brocoió" pode ser interpretado como alguém que é considerado prejuízo, desinformado ou que não tem compreensão adequada de um assunto.
+2.  **Novo Exemplo:**
+ *   "Ele é um brocoió, sempre se metendo em problemas sem pensar no que pode acontecer."
+3.  **Análise de Sentimento:**
+ *   O sentimento predominante associado ao termo "brocoió" no exemplo fornecido é negativo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 28/93: 'Bucho' ---
+Significado de Referência: Barriga.
+Exemplo de Referência: Estou com o bucho cheio.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "bucho" é um substantivo comum no dialeto nordestino do Brasil, e seu significado pode variar dependendo do contexto. No exemplo fornecido ("Estou com o bucho cheio."), podemos identificar dois significados principais:
+
+1.  **Significado Prático:** "Bucho" pode se referir a um recipiente ou frasco para armazenar alimentos, como um frasco de leite ou um bucho para armazenar bolinhos. Nesse contexto, o termo é usado para descrever a capacidade ou a capacidade de armazenar algo.
+2.  **Significado Social ou Cultural:** Em alguns casos, "bucho" pode ser usado de forma mais coloquial ou informal para se referir a alguém que está com fome ou que precisa comer. Nesse contexto, o termo pode ter um significado mais negativo ou desagradável.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "bucho" de forma correta e natural:
+
+"Eu estou com um bucho cheio de frutas frescas para levar para o trabalho."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "bucho" é positivo. O uso de "
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 29/93: 'Bulir' ---
+Significado de Referência: Mexer com alguém, provocar, incomodar.
+Exemplo de Referência: Menino, não bula com o cachorro!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Bulir" é um verbo que se refere a uma ação de se tornar ou se tornar mais forte, mais agressivo ou mais determinado. Nesse contexto, o termo é usado para indicar que alguém está se tornando mais agressivo ou mais determinado em relação a uma situação ou a um objeto.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original que usa o termo "Bulir" de forma correta e natural:
+
+"Seu irmão está bulindo de raiva, ele vai burlar o pai para ir ao cinema sozinho!"
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Menino, não bula com o cachorro!"), o sentimento predominante associado ao termo "Bulir" é negativo. O menino está expressando uma preocupação ou uma repreensão ao seu irmão, indicando que ele está se tornando agressivo ou descontrolado em relação ao cachorro.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 30/93: 'Cabra' ---
+Significado de Referência: Indivíduo, sujeito (geralmente masculino).
+Exemplo de Referência: Aquele cabra é da peste.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "Cabra" é um substantivo comum no dialeto nordestino do Brasil, e seu significado pode variar dependendo do contexto e da região. Em geral, "cabra" é usado para se referir a alguém que é considerado louco, estranho ou desvairado, como se fosse uma espécie de animal. No entanto, em alguns casos, pode ser usado de forma mais leve ou até mesmo como uma forma de expressar desaprovação ou desagrado.
+
+**2. Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Cabra" de forma correta e natural:
+
+"O médico disse que o paciente era um cabra, e não um homem normal."
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido ("Aquele cabra é da peste."), o sentimento predominante associado ao termo é negativo. A expressão "da peste" é uma metáfora que se refere a alguém que é considerado louco, desvairado ou perigoso, o que é uma ideia negativa. A palavra "cabra" é usada de forma pejorativa para descrever essa pessoa, o que reflete um sentimento de desaprovação ou des
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 31/93: 'Cacunda' ---
+Significado de Referência: Costas, dorso.
+Exemplo de Referência: Levei o saco de cimento na cacunda.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Cacunda" é um expressão regional do dialeto nordestino do Brasil, que pode ter diferentes significados dependendo do contexto e da região onde é utilizado. No exemplo fornecido, "Levei o saco de cimento na cacunda", o termo é usado de forma coloquial para se referir a alguém que é considerado "barrido" ou "desleal", como se fosse alguém que está sendo prejudicado por alguém. Nesse contexto, o termo "cacunda" refere-se a alguém que é considerado "barrido" ou "desleal", e não necessariamente a algo físico.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Cacunda" de forma correta e natural:
+
+"O político foi acusado de ser cacunda por seus oponentes, que alegam que ele está sendo prejudicado pela corrupção."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Cacunda" é negativo. O uso do termo em "Levei o saco de cimento na cacunda" sugere que alguém está sendo prejudicado por alguém, o que
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 32/93: 'Cafuringa' ---
+Significado de Referência: Coisa muito pequena.
+Exemplo de Referência: Que letra cafuringa, não consigo ler.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+1.  **Explicação do Significado:** O termo "Cafuringa" é um termo coloquial que se refere a alguém que é muito lento, pesado ou difícil de entender. No contexto do exemplo fornecido, "Que letra cafuringa, não consigo ler" é uma expressão que indica que o autor está frustrado ou desanimado em ler, devido à dificuldade de compreender as letras.
+
+2.  **Novo Exemplo:** Crie uma nova frase original usando o termo "Cafuringa" de forma correta e natural.
+
+    "Eu estou cansado, meu amigo, e não consigo entender essa letra cafuringa."
+
+3.  **Análise de Sentimento:** No exemplo fornecido, o sentimento predominante associado ao termo "Cafuringa" é negativo. O autor está expressando frustração e desânimo em relação à dificuldade de compreender as letras.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 33/93: 'Cagado' ---
+Significado de Referência: Sortudo.
+Exemplo de Referência: Ele ganhou na loteria, que cabra cagado!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "cagado" é um expressão regional do dialeto nordestino do Brasil, que pode ter múltiplos significados. Nesse contexto, "cagado" pode se referir a alguém que é obstinado, desafiador ou difícil de convencer. No exemplo fornecido, "cagado" é usado para descrever alguém que ganhou na loteria, o que pode ser interpretado como uma forma de expressar surpresa ou admiração.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "cagado" de forma correta e natural:
+
+"Ele é um cagado para ganhar prêmios, não é?"
+
+**Análise de Sentimento:**
+
+O sentimento predominante associado ao termo "cagado" no exemplo fornecido é positivo. A expressão "que cabra cagado!" sugere uma forma de admiração ou surpresa, indicando que o ganho da pessoa é considerado impressionante ou desafiador.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 34/93: 'Cambito' ---
+Significado de Referência: Perna fina.
+Exemplo de Referência: Ele tem uns cambitos que parecem dois gravetos.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+-   "Cambito" é um termo que se refere a algo que é irregular, desprovido de regularidade ou perfeição, como se fosse uma peça de um objeto que não está perfeitamente unida ou que tem uma estrutura irregular.
+-   Nesse contexto, o termo "Cambito" é usado para descrever um objeto que não está perfeitamente unido ou que tem uma estrutura irregular, como se fosse uma peça de um objeto que não está perfeitamente unida ou que tem uma estrutura irregular.
+-   Em termos de sentimento, o termo "Cambito" pode ter um sentimento positivo, negativo ou neutro dependendo do contexto e do uso correto do termo.
+
+**Novo Exemplo:**
+
+Ele é um artista muito talentoso, mas ele tem uns cambitos que parecem dois gravetos.
+
+**Análise de Sentimento:**
+
+-   Sentimento predominante: Positivo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 35/93: 'Cão chupando manga' ---
+Significado de Referência: Pessoa muito feia ou muito valente e destemida.
+Exemplo de Referência: Ele enfrentou o ladrão, parecia o cão chupando manga.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Cão chupando manga" é um expressão regional do dialeto nordestino do Brasil, que pode ter diferentes significados dependendo do contexto e da intenção do falante. No exemplo fornecido, "Ele enfrentou o ladrão, parecia o cão chupando manga", o significado mais comum é que o cão esteja sendo usado como uma metáfora para alguém que está sendo tratado com crueldade ou injustiça, como se fosse um animal que está sendo maltratado. Nesse contexto, o cão chupando manga se refere à perda de dignidade ou à perda de dignidade moral.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Cão chupando manga" de forma correta e natural:
+
+"Ele foi acusado de roubar o carro, mas parecia que o cão chupando manga estava assistindo, como se fosse o culpado."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Cão chupando manga" é Neutro. A frase apresenta uma narrativa objetiva e imparcial, onde o cão é descrito como se fosse alguém que está sendo tratado injustamente
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 36/93: 'Caritó' ---
+Significado de Referência: Mulher que ficou solteira, que não se casou.
+Exemplo de Referência: A tia ficou no caritó.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Caritó" é um adjetivo que se refere a alguém que é muito carinhoso, gentil e amigável. Nesse contexto, o termo é usado para descrever uma pessoa que é muito atenciosa e cuidadosa com os outros, especialmente com as pessoas mais vulneráveis ou necessitadas. O significado do termo "Caritó" é positivo, pois indica uma atitude de caridade e generosidade.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Caritó" de forma correta e natural:
+
+"O professor era muito caritó, sempre ajudando seus alunos a encontrar ajuda financeira para estudar."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("A tia ficou no caritó."), o sentimento predominante associado ao termo é positivo. A frase apresenta uma imagem de uma tia que é muito carinhosa e generosa, ajudando seus filhos a encontrar ajuda financeira para estudar. Essa atitude é caracterizada por uma sensação de caridade e amizade, o que é evidente no uso do termo "caritó".
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 37/93: 'Catota' ---
+Significado de Referência: Secreção nasal ressecada.
+Exemplo de Referência: O menino estava com o dedo no nariz tirando catota.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Catota" é um substantivo que se refere a uma pessoa que se comporta de maneira estratégica ou astuta, muitas vezes para obter vantagens ou benefícios. Nesse contexto, o termo é usado para descrever uma pessoa que está tentando enganar ou manipular alguém, como o menino no exemplo fornecido. No entanto, é importante notar que o termo também pode ter um significado mais amplo, incluindo a pessoa que se comporta de maneira astuta ou estratégica em geral.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Catota" de forma correta e natural:
+
+"O empresário foi acusado de ser um catota e de ter enganado muitos investidores com promessas falsas de lucros."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Catota" é negativo. A pessoa que está sendo acusada de ser um catota é vista como uma pessoa astuta e enganadora, o que é caracterizado por um sentimento de desconfiança e insatisfação.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 38/93: 'Chapéu de touro' ---
+Significado de Referência: Chifre, pessoa traída.
+Exemplo de Referência: Ele nem desconfia que está usando um chapéu de touro.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Chapéu de touro" é um exemplo clássico de expressão regional no dialeto nordestino do Brasil. Nesse contexto, o termo é usado de forma coloquial para se referir a alguém que está usando um chapéu de couro, que é um tipo de chapéu tradicional do Nordeste. O significado do termo pode ser interpretado de várias maneiras, dependendo do contexto e da região onde é usado.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Chapéu de touro" de forma correta e natural:
+
+"Ele sempre usa um chapéu de touro quando está caminhando pela praia."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Ele nem desconfia que está usando um chapéu de touro."), o sentimento predominante associado ao termo é positivo. O uso do termo "não desconfia" sugere que a pessoa está confiante em que está usando um chapéu de touro, o que é uma característica comum do dialeto nordestino. Além disso, o termo "não desconfia" também pode ser interpretado como uma forma de confiança ou confiança, o
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 39/93: 'Dar o grau' ---
+Significado de Referência: Fazer algo com capricho, aperfeiçoar.
+Exemplo de Referência: Vou dar o grau na limpeza da casa hoje.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Dar o grau" é um expressão regional usada no dialeto nordestino do Brasil, que significa "dar uma boa limpeza" ou "fazer uma boa limpeza". Nesse contexto, o termo é usado para indicar que a limpeza está sendo feita de forma eficaz e adequada ao local.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Dar o grau" de forma correta e natural:
+
+"Vou dar o grau na limpeza da minha casa hoje, para que ela fique mais organizada e aconchegante."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Vou dar o grau na limpeza da casa hoje."), o sentimento predominante associado ao termo é positivo. A frase consegue transmitir uma sensação de orgulho e satisfação pela limpeza da casa, o que é característico do sentimento positivo associado a "dar o grau".
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 40/93: 'Desembestado' ---
+Significado de Referência: Em alta velocidade, sem rumo, apressado.
+Exemplo de Referência: Ele saiu desembestado pela rua.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Desembestado" tem dois significados principais no contexto do dialeto nordestino do Brasil. 
+
+1.  **Significado Prático:** Nesse contexto, o termo "Desembestado" refere-se a um grupo de pessoas que se reunem para realizar atividades culturais, esportivas ou sociais. Essas reuniões podem ser realizadas em locais públicos ou privados, como casas, escolas ou igrejas. O termo é frequentemente usado para descrever reuniões de grupos de amigos, familiares ou colegas de trabalho.
+2.  **Significado Emotivo:** No entanto, o termo também pode ter um significado emocional mais próximo, relacionado à perda de um ente querido ou a um evento traumático. Nesse caso, o termo pode ser usado para expressar tristeza, dor ou desespero.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Desembestado" de forma correta e natural:
+
+"Depois da festa, eles se reúnem todos os dias no desembestado para compartilhar histórias e lembranças."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Ele saiu desembestado pela rua."), o sentimento predominante associ
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 41/93: 'Diacho' ---
+Significado de Referência: Eufemismo para 'Diabo'.
+Exemplo de Referência: Que diacho é isso?
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  **Significado do Termo "Diacho":** O termo "diacho" é um termo coloquial e regional que se refere a algo que é considerado estranho, incompreensível ou confuso. Nesse contexto, o termo "diacho" é usado para expressar surpresa, confusão ou desconexão com algo ou alguém.
+2.  **Ambiguidade do Termo:** Embora o termo "diacho" possa ter um significado mais amplo que se refere a qualquer coisa que seja incompreensível ou confuso, no contexto do exemplo fornecido, o termo é usado de forma mais específica, indicando surpresa ou confusão com algo ou alguém. Portanto, a ambiguidade do termo é mais focada na expressão de surpresa ou desconexão.
+3.  **Novo Exemplo:** Aqui está uma nova frase original usando o termo "Diacho" de forma correta e natural:
+
+    "Eu estou confuso com o que você disse, é um diacho, não entendi bem!"
+
+**Análise de Sentimento:**
+
+1.  **Sentimento Predominante:** No exemplo fornecido ("Que diacho é isso?"), o sentimento predominante é positivo, pois o
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 42/93: 'Empanzinado' ---
+Significado de Referência: De barriga cheia, estufado.
+Exemplo de Referência: Comi tanto que fiquei empanzinado.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Empanzinado" é um expressão regional que se refere a uma situação de estar muito saciado ou satisfeito, especialmente de uma refeição. Nesse contexto, o termo é usado para descrever uma situação em que alguém se satisfez muito demais, o que pode ser considerado excessivo ou insatisfeito.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Empanzinado" de forma correta e natural:
+
+"Comi tanto que fiquei empanzinado, aí não posso mais comer mais nada."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Comi tanto que fiquei empanzinado."), o sentimento predominante associado ao termo é positivo. A expressão "fiquei empanzinado" indica uma sensação de satisfação e contentamento, o que é característico de uma situação de estar muito saciado.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 43/93: 'Encarcar' ---
+Significado de Referência: Apertar com força.
+Exemplo de Referência: Encarque o botão para a campainha tocar.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "Encarcar" é um verbo que se refere a uma ação de colocar algo na posição de encarar, ou seja, de frente para a pessoa ou coisa. Nesse contexto, o termo é usado para indicar a ação de colocar um botão na posição de encarar para que a campainha toque. Isso é comum em contextos de segurança, como em portais ou fechaduras.
+
+**2. Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Encarcar" de forma correta e natural:
+
+"O carro encarcou o poste da luz vermelha para evitar o acidente que estava a perto."
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Encarcar" é positivo. A ação de colocar o botão na posição de encarar para que a campainha toque é uma ação segura e responsável, o que evita acidentes. Além disso, a frase é escrita de forma clara e concisa, o que contribui para a sensação de segurança e confiança que a ação implica.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 44/93: 'Enxerido' ---
+Significado de Referência: Intrometido, metido.
+Exemplo de Referência: Deixe de ser enxerido e cuide da sua vida.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+-   "Enxerido" é um termo que, em seu contexto, indica a falta de atenção, a negligência ou a falta de cuidado com alguém ou algo. Nesse caso, o termo é usado para expressar a necessidade de mudar de comportamento ou atenção, o que é comum no dialeto nordestino do Brasil.
+-   Em termos de significado, "Enxerido" pode ser interpretado de várias maneiras, dependendo do contexto e da intenção do falante. No entanto, em sua forma mais comum, é usado para indicar a necessidade de mudar de comportamento ou atenção, o que pode ser interpretado como negativo ou desafiador.
+
+**Novo Exemplo:**
+
+-   "Aquele cara é um enxerido, sempre se esquecer de mim. Deixe de ser enxerido e cuide da sua vida."
+
+**Análise de Sentimento:**
+
+-   O sentimento predominante associado ao termo "Enxerido" no exemplo fornecido é negativo. A expressão "Deixe de ser enxerido" é usada para condenar o comportamento do personagem e incentivar a mudança de atenção ou comportamento.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 45/93: 'Estrambólico' ---
+Significado de Referência: Esquisito, extravagante.
+Exemplo de Referência: Ele apareceu com uma roupa estrambólica.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "Estrambólico" é um adjetivo que se refere a algo que é excessivamente gótico, ornado ou de luxúria excessiva. Nesse contexto, o termo é usado para descrever uma pessoa ou algo que está em um estágio de decadência ou decadência social, como uma vida de lutas ou de má vida.
+
+**2. Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Estrambólico" de forma correta e natural:
+
+"Ele é um estrambólico que vive em um apartamento modesto."
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido ("Ele apareceu com uma roupa estrambólica."), o sentimento predominante associado ao termo é positivo. A descrição de uma pessoa com uma roupa estrambólica sugere que ela está se expressando de maneira extravagante ou excessiva, o que pode ser visto como uma característica positiva ou até mesmo divertida.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 46/93: 'Estribado' ---
+Significado de Referência: Com muito dinheiro, rico.
+Exemplo de Referência: Depois que ganhou a herança, ele ficou estribado.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Estribado" tem dois significados principais no contexto do dialeto nordestino do Brasil. 
+
+-   **Significado 1:** Em um contexto de herança ou patrimônio, "estribado" se refere a alguém que é considerado responsável por cuidar ou gerenciar algo, como uma propriedade ou uma herança. Nesse sentido, o termo pode indicar uma sensação de responsabilidade ou cuidado excessivo.
+-   **Significado 2:** Em um contexto de estabilidade ou estabilidade financeira, "estribado" pode se referir a alguém que é considerado estável ou confiável, como um investidor ou um empreendedor. Nesse sentido, o termo pode indicar uma sensação de segurança ou confiança.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Estribado" de forma correta e natural:
+
+"Depois que ganhou a herança, ele ficou estribado com a responsabilidade de cuidar do imóvel."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Depois que ganhou a herança, ele ficou estribado."), o sentimento predominante associado ao termo "Estribado" é positivo. O uso do
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 47/93: 'Folote' ---
+Significado de Referência: Frouxo, largo.
+Exemplo de Referência: A calça está folote na cintura.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Folote" é um adjetivo que se refere a algo que está preso ou limitado, como uma corda ou um laço. Nesse contexto, o termo "Folote" é usado para descrever uma situação em que algo está sendo mantido em uma posição limitada ou restrita. No exemplo fornecido, "A calça está folote na cintura", o termo "Folote" é usado para descrever a situação de que a calça está presa na cintura, o que pode ser considerado uma situação limitante ou restritiva.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Folote" de forma correta e natural:
+
+"A roupa está folote na mão do meu pai."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Folote" é positivo. A frase "A calça está folote na cintura" é uma expressão comum no dialeto nordestino, e o uso do termo "Folote" não parece ter um sentimento negativo ou ambíguo. Além disso, a situação de que a calça está presa na cintura pode ser considerada uma
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 48/93: 'Fresco/Frescar' ---
+Significado de Referência: Fazer manha, brincadeira boba, provocação.
+Exemplo de Referência: Deixe de frescar, isso não tem graça.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "fresco/frescar" é um expressão regional do dialeto nordestino do Brasil, que tem dois significados principais:
+
+1.  **Fresco:** Refere-se a algo que está fresco, novo ou de alta qualidade. Nesse contexto, o termo "fresco" indica algo que é saudável, agradável ou de grande valor.
+2.  **Frescar:** Também pode se referir a algo que está seco, seco ou não está mais fresco. Nesse contexto, o termo "frescar" indica algo que está seco, seco ou não está mais presente.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "fresco/frescar" de forma correta e natural:
+
+"O café é tão rico e fresco que vale a pena esperar até o amanhecer para desfrutar dele."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Deixe de frescar, isso não tem graça."), o sentimento predominante associado ao termo é negativo. A expressão "Deixe de frescar" é uma crítica ao consumo excessivo de alimentos, enquanto "essa coisa não tem graça" é uma expressão de desaprovação.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 49/93: 'Fulero' ---
+Significado de Referência: De má qualidade, vagabundo, sem valor.
+Exemplo de Referência: Que relógio fulero, quebrou no primeiro dia.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Fulero" é um adjetivo nordestino que se refere a alguém que é ávido, apetiteiro ou que tem um gosto intenso por coisas, especialmente por alimentos ou bebidas. Nesse contexto, o termo é usado para descrever alguém que é muito gostooso ou que tem um apetite excessivo.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Fulero" de forma correta e natural:
+
+"O fulero do café não parou de beber e comer até o amanhecer."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Que relógio fulero, quebrou no primeiro dia."), o sentimento predominante associado ao termo é positivo. O uso de "fulero" para descrever alguém que é ávido ou apetiteiro sugere uma atitude positiva e satisfatória, o que é caracterizado por um sentimento de alegria e satisfação.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 50/93: 'Futucar' ---
+Significado de Referência: Cutucar, mexer em algo insistentemente.
+Exemplo de Referência: Pare de futucar a ferida.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  **Significado Prático:** O termo "futucar" é um expressão coloquial usada para indicar que alguém está sendo "arrependido" ou "futucando" em uma situação, geralmente relacionada a uma ação que não foi bem-sucedida ou que deu errado.
+2.  **Significado Idioglossal:** No contexto do dialeto nordestino, "futucar" também pode ser usado para expressar desapontamento ou frustração em relação a uma situação ou ação. Por exemplo, "Pare de futucar a minha vontade de ir ao cinema hoje." 
+3.  **Significado Ambiguo:** Em alguns casos, o termo "futucar" pode ser usado de forma mais leve ou humorística para expressar que alguém está sendo "futucando" em uma situação, sem necessariamente condená-la. Por exemplo, "Futucar, eu estou cansado de isso!"
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 51/93: 'Fuzuê' ---
+Significado de Referência: Barulho, confusão, agitação.
+Exemplo de Referência: A festa na rua vizinha fez o maior fuzuê.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Fuzuê" é um termo coloquial e regional, comumente usado no Nordeste do Brasil, especialmente em áreas urbanas e rurais. Com base no contexto do exemplo fornecido ("A festa na rua vizinha fez o maior fuzuê."), podemos inferir que o termo "Fuzuê" refere-se a algo que é considerado grande, impressionante ou de grande valor, como uma festa ou uma celebração.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Fuzuê" de forma correta e natural:
+
+"A festa do aniversário na praia fez o maior fuzuê."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Fuzuê" é positivo. A festa do aniversário na praia é uma ocasião importante e celebrada com grande entusiasmo e orgulho, o que reflete um sentimento positivo e alegre.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 52/93: 'Gaiato' ---
+Significado de Referência: Pessoa cheia de gracinhas, engraçadinho.
+Exemplo de Referência: Aquele menino é muito gaiato, vive fazendo piada.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Gaiato" é um adjetivo que se refere a alguém que é carinhoso, gentil e fácil de se divertir. Nesse contexto, o termo é usado para descrever alguém que é muito amigável e divertido, como aquele menino que está fazendo piada no exemplo fornecido.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Gaiato" de forma correta e natural:
+
+"O gaiato do meu amigo é sempre pronto para uma boa diversão, e não hesita em fazer piadas para me fazer rir."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Gaiato" é positivo. A frase é usada para descrever uma pessoa que é carinhosa e divertida, o que é caracterizado por um sentimento positivo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 53/93: 'Galego' ---
+Significado de Referência: Pessoa loira ou de pele muito clara.
+Exemplo de Referência: O filho dela nasceu galego de olho azul.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Galego" é um termo regional que se refere a um grupo étnico e cultural específico do nordeste brasileiro, originário da região da Galiza, na Espanha. No contexto do exemplo fornecido, "Galego" se refere a um filho que nasceu na região da Galiza, especificamente em Portugal, mas que vive no nordeste do Brasil.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original que usa o termo "Galego" de forma correta e natural:
+
+"O filho da minha avó nasceu galego de olho azul e tem uma personalidade muito diferente do pai."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Galego" é positivo. A frase "nasceu galego de olho azul" sugere que o filho tem uma personalidade única e especial, que é caracterizada por uma beleza física notável, como "olho azul". Isso evoca uma sensação de admiração e orgulho pelo filho.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 54/93: 'Gastura' ---
+Significado de Referência: Sensação desagradável, enjoo, aflição.
+Exemplo de Referência: Ficar naquele barco me deu uma gastura.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Gastura" é um expressão regional do dialeto nordestino do Brasil, que pode ter múltiplos significados dependendo do contexto. No exemplo fornecido, "Ficar naquele barco me deu uma gastura", o termo parece indicar uma experiência de alegria, prazer ou surpresa, como se fosse uma forma de expressar que algo foi muito bom ou divertido. No entanto, é importante notar que o termo também pode ter um significado mais sombrio, como se fosse uma forma de expressar que algo foi muito difícil ou doloroso, como em "Ficar naquele barco me deu uma gastura de infelicidade".
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Gastura" de forma correta e natural:
+
+"Eu fiquei na praia e vi uma cachoeira incrível, então fiquei naquele barco me deu uma gastura de pura alegria."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Gastura" é positivo. A expressão "me deu uma gastura de pura alegria" sugere que a pessoa se sentiu muito feliz
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 55/93: 'Gota-serena' ---
+Significado de Referência: Expressão de irritação, praga.
+Exemplo de Referência: Mas que gota-serena, perdi a chave de novo!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Gota-serena" é um expressão regional que pode ter diferentes significados dependendo do contexto e da intenção do falante. No exemplo fornecido, "Mas que gota-serena, perdi a chave de novo!" é usado para expressar surpresa ou frustração ao perder algo importante (a chave). Nesse caso, o termo "Gota-serena" é usado para descrever uma situação de perda ou frustração.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Gota-serena" de forma correta e natural:
+
+"Eu estava esperando o meu avião para voar para o Rio de Janeiro, mas quando cheguei ao aeroporto, a fila estava tão longa que eu estava passando gota-serena!"
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Gota-serena" é positivo. A expressão é usada para descrever uma situação de frustração e surpresa, o que é característico de um sentimento positivo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 56/93: 'Guenzo' ---
+Significado de Referência: Magro, esquelético.
+Exemplo de Referência: O cachorro estava guenzo de fome.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "Guenzo" é um adjetivo que se refere a alguém que está com fome, particularmente em um contexto de necessidade ou urgência. Nesse contexto, o termo evoca uma sensação de desespero, de que alguém está lutando para sobreviver, como um animal que está procurando comida. No exemplo fornecido, "O cachorro estava guenzo de fome", o termo "guenzo" é usado para descrever a situação de fome do cachorro, indicando que ele está em uma situação de necessidade e desespero.
+
+**2. Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Guenzo" de forma correta e natural:
+
+"O pobre homem estava guenzo de fome, então decidiu procurar um lugar para comer."
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Guenzo" é positivo. A expressão "de fome" evoca uma sensação de necessidade e desespero, o que é característica de um sentimento positivo. Além disso, o uso do termo "pobre" adiciona uma sensação de desespero e vulnerabilidade, o
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 57/93: 'Inhaca' ---
+Significado de Referência: Mau cheiro, odor forte (geralmente de suor).
+Exemplo de Referência: Depois do jogo, ele estava com uma inhaca terrível.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Inhaca" tem dois significados principais no contexto do dialeto nordestino do Brasil. 
+
+-   **Significado 1:** Em um contexto de desempenho físico, "Inhaca" pode se referir a uma situação de estar cansado, cansado ou exausto, como em "Depois do jogo, ele estava com uma inhaca terrível." Nesse caso, o termo é usado para descrever a intensidade do esforço físico realizado durante o jogo.
+
+-   **Significado 2:** Em um contexto emocional ou psicológico, "Inhaca" pode se referir a uma situação de estar desconfortável, nervoso ou ansioso, como em "Depois do jogo, ele estava com uma inhaca terrível." Nesse caso, o termo é usado para descrever a sensação de ansiedade ou desconforto que o indivíduo sente após o esforço físico realizado durante o jogo.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Inhaca" de forma correta e natural:
+
+"Depois do trabalho, ele estava com uma inhaca de estresse."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Depois do jogo, ele estava com uma inhaca
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 58/93: 'Invocado' ---
+Significado de Referência: Zangado, irritado; também pode ser algo complicado ou impressionante.
+Exemplo de Referência: Ele ficou invocado com a brincadeira. / Aquele carro é invocado.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+-   "Invocado" é um termo que, em seu contexto, se refere a alguém que é convidado para participar de alguma atividade, seja uma brincadeira, um jogo, uma festa, entre outros.
+-   Nesse sentido, o termo "Invocado" tem um significado positivo, pois indica que alguém está sendo convidado para participar de algo alegre e divertido.
+-   No entanto, é importante notar que, em alguns contextos, o termo "Invocado" pode ter um significado negativo, especialmente em relação a pessoas que são consideradas inúteis ou indesejáveis, como um invocado de trabalho ou de responsabilidades.
+-   No caso do exemplo fornecido, "Ele ficou invocado com a brincadeira", o sentimento predominante associado ao termo é positivo, pois indica que a pessoa está se divertindo e participando de algo alegre.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original que usa o termo "Invocado" de forma correta e natural:
+
+"Ele foi invocado para participar do jogo de futebol da escola."
+
+**Análise de Sentimento:**
+
+-   O sentimento predominante associado ao termo "Invocado" no exemplo fornec
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 59/93: 'Jerimum' ---
+Significado de Referência: Abóbora.
+Exemplo de Referência: A sopa de jerimum estava uma delícia.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Jerimum" é um substantivo que pertence ao gênero feminino no dialeto nordestino do Brasil. Com base no contexto do exemplo fornecido ("A sopa de jerimum estava uma delícia."), podemos inferir que o termo "Jerimum" se refere a uma espécie de sopa ou almoço tradicional, possivelmente feito com ingredientes típicos da região nordestina. O termo também pode ter um significado mais amplo, relacionado à sabor ou a qualidade de algo, como em "A sopa de jerimum estava uma delícia."
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Jerimum" de forma correta e natural:
+
+"O chef fez uma sopa de jerimum para o aniversário do meu amigo, e ela desfrutou muito."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("A sopa de jerimum estava uma delícia."), o sentimento predominante associado ao termo é positivo. A expressão "estava uma delícia" indica que a sopa foi muito boa e agradável, o que é característico de um sentimento positivo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 60/93: 'Liso' ---
+Significado de Referência: Sem dinheiro, quebrado.
+Exemplo de Referência: Este mês eu estou liso, não posso sair.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "liso" em seu contexto nordestino é frequentemente usado para descrever uma pessoa que está bem, saudável e sem problemas. No entanto, também pode ser usado para indicar que alguém está em um estado de descanso ou relaxamento, sem qualquer preocupação ou tensão. Nesse sentido, "liso" pode ser usado para expressar alegria, contentamento ou tranquilidade.
+
+**Novo Exemplo:**
+
+"Depois de uma longa viagem, eu estou liso e pronto para voltar ao trabalho."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "liso" é positivo. A pessoa está expressando alegria e contentamento ao estar finalmente pronta para voltar ao trabalho, após uma longa viagem. O uso do verbo "estou" também sugere uma sensação de relaxamento e descanso, o que reforça a ideia de que a pessoa está lisa e pronta para enfrentar as tarefas do dia.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 61/93: 'Macambúzio' ---
+Significado de Referência: Tristonho, pensativo, melancólico.
+Exemplo de Referência: Ele anda macambúzio pelos cantos desde que ela viajou.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Macambúzio" é um adjetivo que se refere a alguém que é muito ativo, movimentado ou em constante movimento, especialmente em áreas urbanas ou de grande movimento. Nesse contexto, o termo "macambúzio" sugere uma pessoa que está sempre em movimento, seja para se divertir, para trabalhar, ou para se desfrutar de atividades.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Macambúzio" de forma correta e natural:
+
+Ele é um macambúzio de 25 anos, sempre em movimento, desde que ele ganhou a concorrência.
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Ele anda macambúzio pelos cantos desde que ela viajou."), o sentimento predominante associado ao termo é positivo. A palavra "macambúzio" evoca uma sensação de energia, movimento e alegria, o que é refletido na frase em que o termo é usado para descrever a personalidade do personagem.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 62/93: 'Mainha' ---
+Significado de Referência: Forma carinhosa de se referir à mãe.
+Exemplo de Referência: Mainha, a senhora quer um copo d'água?
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "Mainha" é um expressão regional que pode ter diferentes significados dependendo do contexto e do dialeto nordestino. No contexto do exemplo fornecido, "Mainha" pode ser interpretado de duas maneiras:
+
+-   Em um sentido literal, "Mainha" pode se referir a uma pessoa que está ansiosa por um copo de água, o que é um comportamento comum em muitas regiões do Brasil, especialmente em contextos sociais e informais.
+-   No entanto, em outras áreas do Nordeste, "Mainha" também pode ser usado de forma mais literal, significando "mainhar", que é um termo que se refere a uma atividade de pescar ou caça, especialmente em áreas costeiras.
+
+**2. Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Mainha" de forma correta e natural:
+
+"Mainha, a senhora está ansiosa por uma refeição rápida e saudável."
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Mainha" é positivo. A frase "Mainha, a senhora quer um copo d'água?" é uma pergunta que sugere que a senhora está ansiosa
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 63/93: 'Mangar' ---
+Significado de Referência: Zombar, fazer piada de alguém.
+Exemplo de Referência: Eles vivem a mangar do sotaque dele.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+- O termo "mangar" é um verbo que se refere à prática de mudar ou ajustar a pronúncia de uma palavra, especialmente em relação ao sotaque. Nesse contexto, o termo "mangar" é usado para indicar que alguém está ajustando ou mudando a pronúncia de uma palavra para que ela fique mais natural ou apropriada para o sotaque do local onde está se pronunciando.
+
+**Novo Exemplo:**
+
+- "Eles estão fazendo um show de mangar para o público."
+
+**Análise de Sentimento:**
+
+- O sentimento predominante associado ao termo "mangar" no exemplo fornecido é positivo. A mudança de pronúncia para se adequar ao sotaque do local é uma ação que é considerada positiva e apropriada, indicando um esforço para se comunicar de forma mais eficaz e natural.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 64/93: 'Massa' ---
+Significado de Referência: Legal, bom, ótimo.
+Exemplo de Referência: Que massa essa música!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Massa" no contexto do dialeto nordestino do Brasil é frequentemente usado para expressar surpresa, choque ou admiração. Nesse contexto, "massa" não se refere a uma quantidade grande de pessoas, mas sim a uma sensação de choque ou surpresa profunda. Por exemplo, quando alguém diz "Que massa essa música!", está expressando que a música é incrível ou surpreendente.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Massa" de forma correta e natural:
+
+"Eu não sabia que a música era tão boa, foi uma massa!"
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Que massa essa música!"), o sentimento predominante associado ao termo "Massa" é positivo. A expressão "Que massa essa música!" é uma forma de expressar admiração ou surpresa profunda pela qualidade da música. O uso de "massa" como sinônimo de "excepcional" ou "incomum" reflete essa atitude de admiração.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 65/93: 'Matuto' ---
+Significado de Referência: Pessoa do interior, da roça, com hábitos rústicos.
+Exemplo de Referência: Ele tem um jeito matuto de falar.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Matuto" tem dois significados principais no contexto do dialeto nordestino do Brasil. 
+
+-   **Significado 1:** Em um contexto informal, "Matuto" pode se referir a alguém que é considerado de baixa inteligência ou de baixa educação, o que pode ser interpretado de maneira negativa. Nesse caso, o termo pode ser usado para descrever alguém que fala de forma simples ou desajeitada, sem muita habilidade linguística ou intelectual.
+
+-   **Significado 2:** Em um contexto mais amplo, "Matuto" também pode se referir a alguém que é considerado de baixa inteligência ou de baixa educação de forma mais neutra, sem conotação negativa. Nesse caso, o termo pode ser usado para descrever alguém que tem dificuldades para entender ou expressar-se de forma clara.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Matuto" de forma correta e natural:
+
+"Ele tem um jeito matuto de aprender novas coisas."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Ele tem um jeito matuto de aprender novas coisas."), o sentimento predominante associado ao term
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 66/93: 'Moléstia' ---
+Significado de Referência: Doença; usado como praga ou interjeição de espanto/raiva.
+Exemplo de Referência: Que moléstia dos cachorros!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Moléstia" é um termo coloquial e informal que é comumente usado no dialeto nordestino do Brasil. Com base no contexto do exemplo fornecido ("Que moléstia dos cachorros!"), podemos inferir que o termo se refere a uma situação de desalinhamento ou desordem, possivelmente relacionada à conduta dos animais.
+
+No contexto do dialeto nordestino, "Moléstia" pode ser interpretado de diferentes maneiras, dependendo do contexto e da intenção do falante. Por exemplo:
+
+-   Em um contexto de humor ou ironia, "Moléstia" pode ser usado para expressar uma situação absurda ou desalinhada.
+-   Em um contexto de preocupação ou preocupação com a saúde dos animais, "Moléstia" pode ser usado para expressar uma situação de preocupação ou preocupação com a saúde dos animais.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Moléstia" de forma correta e natural:
+
+"O cachorro estava tão moléstia de correr que não conseguiu parar de brincar com o cachorro de férias!"
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sent
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 67/93: 'Munganga' ---
+Significado de Referência: Careta, trejeito, palhaçada.
+Exemplo de Referência: O palhaço fazia munganga para as crianças.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+1.  Explicação do Significado:
+
+    -   O termo "Munganga" é um termo coloquial utilizado no Nordeste do Brasil, especialmente em regiões como o Pernambuco e o Rio Grande do Norte. Ele tem várias significados, dependendo do contexto em que é usado. Nesse caso, no exemplo fornecido, "Munganga" é usado para se referir a um tipo de palhaço ou artista de teatro que faz apresentações com palhaça, música e dança. No entanto, também pode ser usado para se referir a uma pessoa que é considerada misteriosa ou inabalável, como em "O palhaço fazia munganga para as crianças", onde o palhaço é visto como uma figura misteriosa que faz apresentações para as crianças.
+
+    -   Ambiguidade: O termo "Munganga" pode ter múltiplos significados, dependendo do contexto em que é usado. No exemplo fornecido, o termo é usado para se referir a um tipo de palhaço, mas também pode ser usado para se referir a uma pessoa misteriosa.
+
+2.  Novo Exemplo:
+
+    -   "O munganga do palhaço, que fazia munganga para as crianças, era o mais famoso do Rio Grande do Norte
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 68/93: 'Muriçoca' ---
+Significado de Referência: Pernilongo, mosquito.
+Exemplo de Referência: Fui picado por uma muriçoca de noite.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Muriçoca" é um substantivo que se refere a uma pequena ave, geralmente uma espécie de corcunda, que é encontrada em áreas rurais e florestas. No contexto do exemplo fornecido, "Fui picado por uma muriçoca de noite", o termo é usado de forma coloquial e informal para se referir a uma picada ou golpe de uma ave, provavelmente uma muriçoca. Esse uso é comum no dialeto nordestino do Brasil, onde a ave é frequentemente chamada de "muriçoca" devido ao seu comportamento agressivo.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Muriçoca" de forma correta e natural:
+
+"Eu estava passando a noite em uma fazenda ao longo do rio, quando ouvi uma muriçoca voando em direção à minha cabeça."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Muriçoca" é positivo. A muriçoca é uma ave agressiva e pode ser considerada uma ameaça para os humanos, o que pode evocar um sentimento de medo ou repulsa
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 69/93: 'Oxente (Oxe)' ---
+Significado de Referência: Interjeição de surpresa, espanto, admiração.
+Exemplo de Referência: Oxente, você por aqui?
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "Oxente (Oxe)" é um termo coloquial e regional, comumente usado no Nordeste do Brasil. Com base no contexto do exemplo fornecido ("Oxente, você por aqui?"), podemos inferir que o significado do termo é de alguém que está presente ou presente-se, seja de forma física ou imaterial. Isso se alinham com a ideia de "por aqui", que é uma expressão comum no Nordeste para se referir a alguém que está presente ou está sendo procurado.
+
+**2. Novo Exemplo:**
+
+Crie uma nova frase original usando o termo "Oxente (Oxe)" de forma correta e natural.
+
+Exemplo: "Oxente, você está comigo?"
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido ("Oxente, você por aqui?"), o sentimento predominante associado ao termo é positivo. A pergunta é feita de forma amigável e curiosa, o que sugere que o interlocutor está ansioso por saber se a pessoa está presente ou está sendo procurada. A expressão "por aqui" também é uma forma de se referir a alguém de forma familiar e amigável, o que adiciona um sentimento de prox
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 70/93: 'Painho' ---
+Significado de Referência: Forma carinhosa de se referir ao pai.
+Exemplo de Referência: Painho, me ajude aqui.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Painho" é um termo coloquial e regional que se refere a uma pessoa que é considerada "inútil" ou "desprovido de recursos" para resolver um problema ou dificuldade. Nesse contexto, o termo é usado de forma pejorativa para descrever alguém que não consegue resolver um problema por conta própria.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Painho" de forma correta e natural:
+
+"Eu estou cansado e estou com um painho, não sei como resolver esse problema."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Painho, me ajude aqui."), o sentimento predominante associado ao termo é negativo. O uso do termo "Painho" em "Painho, me ajude aqui." sugere que o autor está desesperado e confuso, o que é caracterizado por um sentimento de frustração e desespero.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 71/93: 'Pantim' ---
+Significado de Referência: Manha, frescura, queixume.
+Exemplo de Referência: Deixe de pantim e tome logo o remédio.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Pantim" tem dois significados principais no contexto do dialeto nordestino do Brasil. 
+
+1.  **Significado Prático:** Em termos práticos, "Pantim" é um termo que se refere a um medicamento ou um remédio. Nesse contexto, o termo é usado para indicar que a pessoa precisa tomar o medicamento ou o remédio para aliviar uma condição médica.
+2.  **Significado Social:** No entanto, em alguns casos, "Pantim" também pode ser usado de forma social para expressar desaprovação ou frustração. Nesse caso, o termo é usado para indicar que a pessoa não está satisfeita com a situação e precisa mudar ou tomar medidas para resolver a questão.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Pantim" de forma correta e natural:
+
+"Depois de uma longa noite de sono, eu fui ao médico e disse: 'Pantim, eu estou cansado e preciso de um descanso.'"
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Pantim" é positivo. O uso do termo "Pantim
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 72/93: 'Pegar o beco' ---
+Significado de Referência: Ir embora, sair (geralmente de forma rápida ou discreta).
+Exemplo de Referência: A polícia chegou e todo mundo pegou o beco.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Pegar o beco" é um expressão regional que pode ter diferentes significados dependendo do contexto em que é usado. No contexto do exemplo fornecido, "Pegar o beco" se refere a uma ação de ser preso ou capturado por policiais, o que é um evento negativo.
+
+**Novo Exemplo:**
+
+A polícia fez uma busca em uma casa e pegou o suspeito.
+
+**Análise de Sentimento:**
+
+O sentimento predominante associado ao termo "Pegar o beco" no exemplo fornecido é negativo. A ação de ser preso ou capturado é um evento que envolve a perda de liberdade e a perda de privacidade, o que pode evocar sentimentos de tristeza, medo e frustração.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 73/93: 'Peia' ---
+Significado de Referência: Surra, briga, confusão.
+Exemplo de Referência: Se não se comportar, vai levar uma peia.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  **Significado Primário:** No contexto do exemplo fornecido ("Se não se comportar, vai levar uma peia."), o termo "Peia" se refere a uma punição severa, como uma multa ou uma penalidade severa, imposta por uma autoridade ou uma entidade. Nesse caso, a peia é uma forma de punição que pode ser aplicada de forma discreta ou pública, dependendo do contexto e da intenção da autoridade.
+2.  **Significado Secundário:** Além do significado primário, o termo "Peia" também pode ter um significado mais amplo, relacionado à falta de respeito ou à falta de cooperação. Por exemplo, se alguém não se comportar de acordo com as expectativas, pode ser considerado que está "peiando", ou seja, não se comportando de acordo.
+3.  **Significado Ambíguo:** Em alguns casos, o termo "Peia" pode ter um significado mais amplo ou mais limitado, dependendo do contexto e da intenção da pessoa que o usa. Por exemplo, se alguém diz "Vai levar uma peia", pode ser interpretado como uma forma de punição severa ou como uma forma de advertência.
+
+**Novo Exemplo:**
+
+"Se não se
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 74/93: 'Pelejar' ---
+Significado de Referência: Lutar, insistir, tentar exaustivamente.
+Exemplo de Referência: Pelejei o dia todo para consertar o carro.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+1.  **Explicação do Significado:**
+
+    -   "Pelejar" é um termo que, no contexto do dialeto nordestino, pode ter diferentes significados dependendo do contexto em que é usado. Nesse caso, o significado mais comum é relacionado ao esporte de corrida aquática, que é praticado na região Nordeste do Brasil. No entanto, em contextos diferentes, o termo pode ter significados mais específicos, como em relação a uma corrida de cavalos ou de outros animais, ou até mesmo como uma atividade recreativa.
+2.  **Novo Exemplo:**
+
+    -   "Eu pelejei o dia todo para chegar a tempo para o show."
+
+3.  **Análise de Sentimento:**
+
+    -   O sentimento predominante associado ao termo "Pelejar" no exemplo fornecido é positivo. A pessoa está motivada para chegar ao show no dia todo, o que indica um sentimento de compromisso e dedicação.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 75/93: 'Peste' ---
+Significado de Referência: Coisa ruim; também usado como intensificador.
+Exemplo de Referência: Que menino da peste! / Ele corre que só a peste.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "peste" no contexto do dialeto nordestino do Brasil é frequentemente usado de forma pejorativa para se referir a alguém que é considerado perigoso, desleal ou que causa problemas. Nesse contexto, o termo pode ter um significado mais negativo do que positivo, pois pode ser usado para insultar ou criticar alguém.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original que usa o termo "peste" de forma correta e natural:
+
+"Ele é um peste na nossa comunidade, sempre trazendo problemas e desordem."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Que menino da peste! / Ele corre que só a peste."), o sentimento predominante associado ao termo é negativo. O uso de "peste" como insulto indica uma atitude de desdém e frustração contra alguém.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 76/93: 'Pirangueiro' ---
+Significado de Referência: Mão de vaca, avarento, pão-duro.
+Exemplo de Referência: Ele é tão pirangueiro que não paga nem um café.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "Pirangueiro" é um expressão regional que se refere a alguém que é considerado excessivamente exigente ou perfeccionista, muitas vezes de maneira irônica ou sarcástica. Nesse contexto, o termo é usado para descrever alguém que é muito crítico ou prescrito demais, o que pode ser considerado excessivo ou até mesmo irritante.
+
+**2. Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Pirangueiro" de forma correta e natural:
+
+"Ele é um pirangueiro perfeito, mas às vezes me faz rir quando pega um erro."
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido ("Ele é tão pirangueiro que não paga nem um café."), o sentimento predominante associado ao termo é positivo. A expressão "tão pirangueiro" sugere uma personalidade carinhosa e humorística, e o fato de ele não pagar um café indica que ele é considerado justo e honesto. Além disso, a ironia e a sarcasmo usados em "tão pirangueiro" também contribuem para o sentimento positivo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 77/93: 'Pipoco' ---
+Significado de Referência: Estouro, barulho de explosão.
+Exemplo de Referência: A festa terminou com um pipoco de fogos.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Pipoco" é um expressão regional do dialeto nordestino do Brasil, que pode ter diferentes significados dependendo do contexto e da região onde é usado. No exemplo fornecido, "Pipoco" é usado para descrever uma pequena quantidade ou quantia de algo, como "A festa terminou com um pipoco de fogos." Nesse contexto, o termo se refere à pequena quantidade de fogos que foram usados na festa.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Pipoco" de forma correta e natural:
+
+"A festa foi muito divertida, com um pipoco de música ao vivo."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Pipoco" é positivo. A festa foi considerada divertida, o que se reflete no uso do termo para descrever uma pequena quantidade de música ao vivo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 78/93: 'Quenga' ---
+Significado de Referência: Prostituta (termo pejorativo).
+Exemplo de Referência: (Uso pejorativo, importante para detecção de discurso de ódio).
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Quenga" é um termo pejorativo utilizado no dialeto nordestino do Brasil, com o significado de "estúpido", "ignorante" ou "desprovido de juízo". No contexto do exemplo fornecido, "Quenga" é usado de forma pejorativa para descrever alguém que é considerado estúpido ou ignorante, como em "Quenga que não entenda o que está fazendo".
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Quenga" de forma correta e natural:
+
+"O Quenga que não viu a situação toda, ainda está pensando que a solução era simplesmente ignorar o problema."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Quenga" é negativo. O uso de "Quenga" como pejorativo indica uma atitude de desaprovação ou desdém em relação a alguém que é considerado estúpido ou ignorante.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 79/93: 'Rala-bucho' ---
+Significado de Referência: Dançar forró bem agarrado; festa com forró.
+Exemplo de Referência: Sábado à noite tem rala-bucho no salão.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Rala-bucho" é um expressão regional usada no dialeto nordestino do Brasil, que pode ter múltiplos significados dependendo do contexto e da intenção do falante. No exemplo fornecido, "Sábado à noite tem rala-bucho no salão", o termo pode ser interpretado de maneira positiva ou negativa dependendo do sentimento que o falante quer transmitir.
+
+- **Significado positivo:** "Rala-bucho" pode ser usado para descrever uma situação ou ambiente relaxante e agradável, como "Sábado à noite tem rala-bucho no salão", o que sugere um ambiente social e aconchegante.
+- **Significado negativo:** No entanto, o termo também pode ter um significado negativo, como "Rala-bucho" pode ser usado para descrever uma situação ou ambiente agitado ou incômodo, como "Sábado à noite tem rala-bucho no salão", o que sugere um ambiente estressante ou desconfortável.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Rala-bucho" de forma correta e natural:
+
+"Sábado à noite, a família se reúne para assistir
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 80/93: 'Rapariga' ---
+Significado de Referência: Prostituta, amante (termo pejorativo); em alguns contextos, apenas moça.
+Exemplo de Referência: (Uso majoritariamente pejorativo no Brasil).
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Rapariga" é um adjetivo pejorativo utilizado no Brasil, com o significado de mulher que é considerada fraca, submissa ou desleal. Essa expressão é frequentemente usada de forma negativa para descrever mulheres que são vistas como menos capazes ou menos respeitáveis do que homens.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Rapariga" de forma correta e natural:
+
+"O rapariga do trabalho não tem tempo para se dedicar a hobbies."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Rapariga" é negativo. A expressão "rapariga do trabalho" sugere uma mulher que está ocupada e comprometida com suas responsabilidades, o que pode ser visto como uma crítica à sua capacidade de se dedicar a outras atividades.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 81/93: 'Rebolar no mato' ---
+Significado de Referência: Jogar fora, descartar.
+Exemplo de Referência: Essa cadeira velha, pode rebolar no mato.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Rebolar no mato" é um expressão regional que pode ter diferentes significados dependendo do contexto e do dialeto nordestino. No exemplo fornecido, "Rebolar no mato" é usado para descrever uma cadeira velha que está se desenrolando ou se movendo de forma irregular, como se estivesse "rebolando" ou se movendo de maneira desorganizada. Isso pode ser interpretado como uma expressão de desgaste, desorganização ou até mesmo de desleio.
+
+No contexto do exemplo fornecido, a frase "Essa cadeira velha, pode rebolar no mato" é usada para descrever uma cadeira que está se desenrolando de maneira irregular, o que pode ser interpretado como uma expressão de desgaste ou desorganização. No entanto, é importante notar que o termo "Rebolar no mato" também pode ter um significado mais negativo, como uma expressão de desleio ou de falta de organização.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Rebolar no mato" de forma correta e natural:
+
+"Essa equipe de futebol está rebolar no mato, com uma estratégia que não funciona."
+
+N
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 82/93: 'Se avexe não' ---
+Significado de Referência: Não se apresse, não se preocupe.
+Exemplo de Referência: Se avexe não, que tudo vai dar certo no final.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+- O termo "Se avexe não" é um expressão regional do dialeto nordestino do Brasil, que significa que se algo não acontecer, não há problema, tudo vai dar certo no final. Essa expressão é usada para aliviar a ansiedade ou a preocupação em relação a uma situação específica.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Se avexe não" de forma correta e natural:
+
+- "Se eu não tivesse medo de dar o que é preciso, eu não estaria se sentindo tão assustado."
+
+**Análise de Sentimento:**
+
+- O sentimento predominante associado ao termo "Se avexe não" é positivo. A expressão é usada para aliviar a ansiedade ou a preocupação, indicando que a pessoa não está preocupada ou assustada com a situação.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 83/93: 'Sustança' ---
+Significado de Referência: Força, vigor, alimento que sustenta.
+Exemplo de Referência: Come essa feijoada que tem sustança.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+1.  **Explicação do Significado:**
+    -   O termo "sustança" tem dois significados principais no contexto do dialeto nordestino do Brasil. 
+    -   Em primeiro lugar, "sustança" refere-se a algo que é necessário ou essencial para manter a vida, como a comida, a saúde, a educação, etc. Nesse sentido, "sustança" é um termo que se refere a algo que é necessário para sobreviver ou para manter a vida.
+    -   Em segundo lugar, "sustança" também pode ser usado para se referir a algo que é importante ou fundamental para a qualidade de algo, como a qualidade de uma comida, a qualidade de uma pessoa, etc. Nesse sentido, "sustança" é um termo que se refere a algo que é essencial ou fundamental para a qualidade ou para a existência de algo.
+2.  **Novo Exemplo:**
+    -   "A feijoada é uma sustança para o meu dia a dia."
+3.  **Análise de Sentimento:**
+    -   O sentimento predominante associado ao termo "sustança" no exemplo fornecido é positivo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 84/93: 'Tabaréu' ---
+Significado de Referência: Pessoa do interior, caipira, com modos simples.
+Exemplo de Referência: Ele é um tabaréu, não conhece nada da cidade.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Tabaréu" tem dois significados principais no contexto do dialeto nordestino do Brasil:
+
+1.  **Positivo:** Em alguns casos, "tabaréu" pode ser usado de forma positiva para descrever alguém que é inteligente, astuto ou astuto. Por exemplo, "Ele é um tabaréu, sempre sabe como resolver problemas." Nesse caso, o termo é usado para expressar admiração ou respeito pela inteligência ou habilidade do indivíduo.
+2.  **Negativo:** No entanto, "tabaréu" também pode ser usado de forma negativa para descrever alguém que é desleal, traiçoeiro ou enganador. Por exemplo, "Ele é um tabaréu, sempre me engana." Nesse caso, o termo é usado para expressar frustração ou raiva pela ação do indivíduo.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Tabaréu" de forma correta e natural:
+
+"Ele é um tabaréu, sempre me faz rir com suas piadas."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido ("Ele é um tabaréu, não conhece nada da cidade."), o sent
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 85/93: 'Tamborete de forró' ---
+Significado de Referência: Pessoa muito baixa.
+Exemplo de Referência: Ela dançou com um rapaz que era um tamborete de forró.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+1.  Explicação do Significado:
+
+    O termo "Tamborete de forró" é um expressão regional que se refere a uma pessoa que é conhecida por sua habilidade de dançar com um tamborete, geralmente um instrumento musical tradicional do nordeste do Brasil. Nesse contexto, o tamborete é uma ferramenta que ajuda a criar ritmos e melodias, e a pessoa que o usa é considerada uma artista ou um especialista nesse tipo de dança.
+    O tamborete de forró é um instrumento musical que é frequentemente usado em festas e eventos locais, e é considerado um símbolo da cultura nordestina. O termo "tamborete de forró" pode ser interpretado de diferentes maneiras, dependendo do contexto e da intenção do falante. No entanto, em geral, é usado para descrever uma pessoa que é conhecida por sua habilidade de dançar com um instrumento musical tradicional.
+
+2.  Novo Exemplo:
+
+    "Ele é um tamborete de forró, e sempre que ele entra em um clube, as pessoas começam a dançar."
+
+3.  Análise de Sentimento:
+
+    O sentimento predominante associado ao termo "Tamborete de forró" no exemplo fornecido é positivo.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 86/93: 'Torar' ---
+Significado de Referência: Partir, quebrar, cortar.
+Exemplo de Referência: O menino torou a linha da pipa.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "torar" é um verbo que se refere a uma ação de fazer algo com determinada força ou determinação, muitas vezes de forma abrupta ou descontrolada. Nesse contexto, o termo "torar" é usado para indicar que alguém está fazendo algo com uma determinada intensidade ou determinação, como se estivesse "torando" ou "arrastando" algo.
+
+**2. Novo Exemplo:**
+
+Crie uma nova frase original usando o termo "torar" de forma correta e natural.
+
+Exemplo: "O menino torou a linha da pipa com toda a força, não querendo parar até que a bateria estivesse quebrada."
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido ("O menino torou a linha da pipa."), o sentimento predominante associado ao termo "torar" é positivo. A ação do menino de torar a linha da pipa com toda a força é representada por uma atitude de determinação e intensidade, o que evoca um sentimento de entusiasmo e energia.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 87/93: 'Venta' ---
+Significado de Referência: Nariz.
+Exemplo de Referência: Ele levou um soco na venta.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  **Significado literal:** "Venta" é um termo que se refere à venda de algo, seja um produto, um serviço ou uma informação. Nesse contexto, o termo "venta" é usado para descrever a ação de vender algo.
+2.  **Significado figurado:** No exemplo fornecido ("Ele levou um soco na venda."), o termo "venta" também pode ter um significado figurado, indicando uma ação violenta ou intensa. Nesse caso, o termo "soco" é usado para descrever uma ação violenta ou intensa, o que pode ser interpretado como uma forma de expressar que alguém foi atingido com força excessiva ou violentamente.
+3.  **Significado ambíguo:** Em alguns casos, o termo "venta" pode ter um significado ambíguo, dependendo do contexto e da intenção do falante. Por exemplo, se alguém diz que "ele levou um soco na venda", pode ser interpretado como uma forma de expressar que alguém foi atingido com força excessiva, ou pode ser uma forma de expressar que alguém foi atingido com uma força intensa, sem necessariamente se referir à venda de algo.
+
+**Novo Exemplo:**
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 88/93: 'Visse' ---
+Significado de Referência: Entendeu? Viu? (Usado no final de frases para reforçar ou pedir confirmação).
+Exemplo de Referência: Eu vou sair agora, visse?
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+1.  **Significado Prático:** O termo "Visse" é um verbo que indica a ação de ver ou observar algo, geralmente com um tom de curiosidade ou interesse. Nesse contexto, o termo "Visse" é usado para indicar que o sujeito está observando ou verendo algo, como uma pessoa, um objeto ou um lugar.
+2.  **Significado Idiográfico:** No dialeto nordestino, o termo "Visse" também pode ter um significado idiógico, que pode ser mais próximo do verbo "ver" ou "verbo de observar". Nesse caso, o termo "Visse" pode indicar a ação de ver ou observar algo com um tom de admiração ou surpresa.
+3.  **Ambiguidade:** Em alguns casos, o termo "Visse" pode ter múltiplos significados, dependendo do contexto e da intenção do falante. Por exemplo, se o falante está expressando uma curiosidade ou admiração, o termo "Visse" pode ter um significado mais positivo, enquanto se está expressando uma preocupação ou desconfiança, o significado pode ser mais negativo.
+
+**Novo Exemplo:**
+
+"Eu estou cansado, vou dormir agora,
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 89/93: 'Vixe Maria (Vixe)' ---
+Significado de Referência: Interjeição de espanto, surpresa ou preocupação (contração de 'Virgem Maria').
+Exemplo de Referência: Vixe, esqueci a carteira em casa!
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Vixe Maria (Vixe)" é um expressão regional do dialeto nordestino do Brasil, que pode ter múltiplos significados dependendo do contexto. No exemplo fornecido, "Vixe" é usado como um termo de despedida ou desculpas, enquanto "Maria" é o nome de uma pessoa. Nesse contexto, "Vixe Maria" pode ser interpretado como uma expressão de despedida ou desculpas, como se fosse uma forma de dizer "Vem em paz, Maria" ou "Espero que tudo corra bem para você".
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Vixe Maria (Vixe)" de forma correta e natural:
+
+"Vixe Maria, eu estou cansado e preciso descansar!"
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Vixe Maria (Vixe)" é positivo. A expressão é usada como uma forma de despedida ou desculpas, o que sugere um tom amigável e acolhedor. A frase também tem um tom de confiança e esperança, pois o falante está pedindo que a outra pessoa vá em paz e que tudo corra bem para ela.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 90/93: 'Xeleléu' ---
+Significado de Referência: Puxa-saco, bajulador.
+Exemplo de Referência: Ele só conseguiu o cargo porque é um xeleléu do chefe.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**1. Explicação do Significado:**
+
+O termo "xeleléu" é um termo coloquial e regional, comumente usado no Nordeste brasileiro. Com base no contexto do exemplo fornecido ("Ele só conseguiu o cargo porque é um xeleléu do chefe"), podemos inferir que o termo "xeleléu" refere-se a alguém que é considerado confiável, leal e respeitado, mas também pode ter conotações negativas, como ser considerado "arrotado" ou "coagido" para obter algo.
+
+**2. Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "xeleléu" de forma correta e natural:
+
+"Ele é considerado um xeleléu entre os funcionários do setor público porque sempre está lá para ajudar."
+
+**3. Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "xeleléu" é positivo. O uso de "xeleléu" como um termo de elogio e admiração sugere que o personagem é considerado confiável e respeitado, o que é comum em muitos contextos sociais e profissionais no Nordeste brasileiro.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 91/93: 'Xenhenhém' ---
+Significado de Referência: Conversa fiada, namorico, flerte.
+Exemplo de Referência: Eles estão de xenhenhém no canto da sala.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Xenhenhém" é um adjetivo que se refere a alguém que se sente perturbado ou perturbado por algo ou alguém que não é familiar ou que não se encaixa na cultura ou tradição da pessoa. Nesse contexto, o termo "Xenhenhém" é usado para descrever alguém que se sente desconfortável ou perturbado por algo que não é parte de sua cultura ou tradição.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Xenhenhém" de forma correta e natural:
+
+"Eu sinto-me xenhenhém quando vou ao mercado de segunda mão, porque sempre encontro pessoas que não sabem como usar um smartphone."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Xenhenhém" é Neutro. A pessoa se sente desconfortável ou perturbada por encontrar pessoas que não sabem como usar um smartphone, mas não é extremamente negativo ou positivo. A pessoa está apenas se sentindo desconfortável ou desconfortável, mas não está se sentindo muito triste ou ansioso.
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 92/93: 'Zambeta' ---
+Significado de Referência: Pessoa que tem as pernas tortas para dentro (geno valgo).
+Exemplo de Referência: O jogador de futebol era zambeta, mas corria muito.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "zambeta" é um termo coloquial e regional, comumente usado no Nordeste do Brasil, especialmente em áreas urbanas e rurais. Com base no contexto do exemplo fornecido, podemos inferir que o termo "zambeta" refere-se a alguém que é muito rápido ou ágil, como um jogador de futebol que é considerado zambeta. Isso se deve ao fato de que "zamba" é um termo coloquial que se refere a uma pessoa que é muito rápida ou ágil, e "beta" é um termo que se refere a algo que é muito rápido ou eficiente.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "zambeta" de forma correta e natural:
+
+"O zambeta do time de futebol correu muito rápido durante a partida."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "zambeta" é positivo. O jogador de futebol é considerado zambeta porque ele é muito rápido e ágil, o que lhe permite correr muito rápido durante a partida. Isso é um sentimento positivo e satisfatório, pois o jogador se sente confiante e capaz de realizar
+-------------------------------------------------------------------
+
+--- AVALIANDO TERMO 93/93: 'Zoada' ---
+Significado de Referência: Barulho, ruído alto, confusão.
+Exemplo de Referência: A construção ao lado está fazendo uma zoada infernal.
+--------------------------------------------------
+
+>>> Consultando modelo: meta-llama/Llama-3.2-1B-Instruct (Hugging Face)...
+Aguardando resposta do meta-llama/Llama-3.2-1B-Instruct (Hugging Face) (pode levar um minuto)...
+
+--- Resposta de meta-llama/Llama-3.2-1B-Instruct (Hugging Face) ---
+**Explicação do Significado:**
+
+O termo "Zoada" é um expressão regional do dialeto nordestino do Brasil, que se refere a uma situação em que algo está causando uma grande quantidade de ruído, confusão ou perturbação. Nesse contexto, a construção ao lado pode estar causando uma "zoada" infernal, ou seja, um grande problema ou problema devido à sua presença.
+
+**Novo Exemplo:**
+
+Aqui está uma nova frase original usando o termo "Zoada" de forma correta e natural:
+
+"O barulho da construção ao lado está fazendo uma zoada na minha cabeça."
+
+**Análise de Sentimento:**
+
+No exemplo fornecido, o sentimento predominante associado ao termo "Zoada" é negativo. A construção ao lado está causando uma grande quantidade de ruído e perturbação, o que pode ser considerado um problema ou inconveniente.
+-------------------------------------------------------------------
+
+================================================================================
+AVALIAÇÃO CONCLUÍDA
+================================================================================

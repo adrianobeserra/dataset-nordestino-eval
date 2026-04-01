@@ -1,0 +1,23 @@
+==================================================
+ Resumo da Performance do Modelo de Linguagem
+==================================================
+
+Modelo: Grok (xAI)
+
+Total de Termos Avaliados: 93
+
+--------------------------------------------------
+
+*   **Acertos Totais (Sim):**
+    *   Quantidade: 78
+    *   Percentual: 83.9%
+
+*   **Erros Totais (Não):**
+    *   Quantidade: 12
+    *   Percentual: 12.9%
+
+*   **Acertos Parciais (Parcial):**
+    *   Quantidade: 3
+    *   Percentual: 3.2%
+
+==================================================

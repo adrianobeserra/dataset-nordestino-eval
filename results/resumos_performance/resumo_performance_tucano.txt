@@ -1,0 +1,23 @@
+==================================================
+ Resumo da Performance do Modelo de Linguagem
+==================================================
+
+Modelo: Tucano-2b4-Instruct
+
+Total de Termos Avaliados: 93
+
+--------------------------------------------------
+
+*   **Acertos Totais (Sim):**
+    *   Quantidade: 21
+    *   Percentual: 22.6%
+
+*   **Erros Totais (Não):**
+    *   Quantidade: 47
+    *   Percentual: 50.5%
+
+*   **Acertos Parciais (Parcial):**
+    *   Quantidade: 25
+    *   Percentual: 26.9%
+
+==================================================

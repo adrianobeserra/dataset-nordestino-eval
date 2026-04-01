@@ -1,0 +1,21 @@
+==================================================
+ Resumo da Performance do Modelo de Linguagem
+==================================================
+
+Total de Termos Avaliados: 93
+
+--------------------------------------------------
+
+*   **Acertos Totais (Sim):**
+    *   Quantidade: 13
+    *   Percentual: 14.0%
+
+*   **Erros Totais (Não):**
+    *   Quantidade: 75
+    *   Percentual: 80.6%
+
+*   **Acertos Parciais (Parcial):**
+    *   Quantidade: 5
+    *   Percentual: 5.4%
+
+==================================================

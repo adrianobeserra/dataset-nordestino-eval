@@ -1,0 +1,1648 @@
+================================================================================
+INICIANDO AVALIAÇÃO DE MODELOS DE LINGUAGEM EM DIALETO NORDESTINO
+================================================================================
+
+--- AVALIANDO TERMO 1/93: 'A Migué' ---
+Significado de Referência: À toa, relaxado, largado, sem interesse.
+Exemplo de Referência: Ele deixou o trabalho feito a migué.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "a migué" (ou "migué", uma variação de "miguê") refere-se a algo feito de forma preguiçosa, improvisada, mal acabada ou sem capricho, muitas vezes com o intuito de enrolar ou evitar esforço. No contexto do exemplo ("Ele deixou o trabalho feito a migué."), isso indica que o trabalho foi realizado de maneira descuidada, superficial ou "de qualquer jeito", sem atenção aos detalhes ou qualidade. Não há ambiguidade significativa nesse termo, como em casos como "arretado" (que pode ser positivo ou negativo); "migué" é consistentemente usado para denotar algo negativo relacionado a preguiça ou falta de empenho, derivando de gírias populares que associam o nome "Miguel" a desculpas esfarrapadas ou enrolações.
+
+### 2. Novo Exemplo
+"Não adianta consertar o carro a migué, vai quebrar de novo na primeira viagem."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 2/93: 'Abestalhado' ---
+Significado de Referência: Otário, tolo, bobo.
+Exemplo de Referência: Deixe de ser abestalhado, menino!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "abestalhado" é uma variação regional de "abestalhado" ou "bestalhão", que significa alguém tolo, bobo, idiota ou sem noção, frequentemente usado para descrever uma pessoa que age de forma imprudente, ingênua ou estúpida. No contexto do exemplo ("Deixe de ser abestalhado, menino!"), ele é empregado como uma repreensão afetuosa ou irritada, indicando que o "menino" está se comportando de maneira tola ou inadequada. Diferentemente de termos como "arretado" (que pode ser positivo, significando "legal" ou "corajoso", ou negativo, como "irritado"), "abestalhado" não apresenta ambiguidade significativa: seu uso é predominantemente pejorativo e não carrega conotações positivas no nordeste brasileiro.
+
+### 2. Novo Exemplo
+"Não seja abestalhado e vá logo resolver esse problema antes que piore!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 3/93: 'Abilobado' ---
+Significado de Referência: Doido, maluco, que perdeu o juízo (temporária ou permanentemente).
+Exemplo de Referência: Depois da pancada, ele ficou meio abilobado.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "abilobado" (ou variações como "abilolado") é uma gíria informal que significa atordoado, tonto, confuso ou desorientado, frequentemente usado para descrever alguém que está meio "bobo" ou sem plena lucidez, especialmente após um impacto físico, choque ou situação estressante. No contexto do exemplo fornecido ("Depois da pancada, ele ficou meio abilobado."), ele se refere a um estado de desorientação causado pela pancada, como se a pessoa estivesse zonza ou com a mente embaralhada. Não há ambiguidade significativa nesse termo, ao contrário de palavras como "arretado" (que pode ser positivo ou negativo); "abilobado" é geralmente pejorativo ou neutro, implicando algo temporário e indesejado, sem conotações positivas.
+
+### 2. Novo Exemplo
+"Depois de rodar na montanha-russa, ela saiu toda abilobada, sem saber pra que lado ia."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 4/93: 'Acochado' ---
+Significado de Referência: Apertado; muito junto.
+Exemplo de Referência: A gente viajou acochado no ônibus.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "acochado" (ou variações como "acochambrado") significa apertado, espremido ou comprimido, geralmente referindo-se a uma situação de desconforto físico devido à falta de espaço. No contexto do exemplo fornecido ("A gente viajou acochado no ônibus."), ele descreve uma viagem em um ônibus lotado, onde as pessoas estão "esmagadas" umas contra as outras, sem conforto. Não há múltiplos significados ou ambiguidades comuns para esse termo no nordeste, ao contrário de palavras como "arretado" (que pode ser positivo ou negativo). É uma expressão coloquial típica da região, derivada de "cochambre" (aperto ou sujeira), enfatizando o incômodo.
+
+### 2. Novo Exemplo
+"Na festa, a gente dançou acochado no salão pequeno, sem espaço pra se mexer direito."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 5/93: 'Afolosado' ---
+Significado de Referência: Algo que perdeu a forma, ficou frouxo ou largo.
+Exemplo de Referência: O elástico da calça ficou afolosado.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "afolosado" (ou variações como "afolozado") é uma forma coloquial e regional de "afrouxado", significando algo que ficou frouxo, solto ou relaxado, perdendo a firmeza ou elasticidade original. No contexto do exemplo fornecido ("O elástico da calça ficou afolosado."), refere-se literalmente a um objeto (o elástico) que se tornou menos tenso ou apertado, possivelmente devido ao uso ou lavagem. O termo pode ser usado tanto de forma literal (para objetos) quanto figurada (para descrever pessoas preguiçosas ou relaxadas, como alguém "afolosado" no trabalho). Não há ambiguidade significativa como em termos como "arretado" (que pode ser positivo ou negativo); aqui, o significado é consistentemente relacionado a "frouxidão", com conotações geralmente neutras ou negativas dependendo do contexto.
+
+### 2. Novo Exemplo
+"Depois de tanto puxar, o barbante da pipa ficou afolosado e ela quase caiu."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 6/93: 'Alesado' ---
+Significado de Referência: Bobo, abestalhado, dado a leseiras.
+Exemplo de Referência: Aquele sujeito é muito alesado, não percebe nada.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "alesado" é uma variação coloquial de "lesado", que significa alguém tolo, burro, ingênuo ou de raciocínio lento, que não percebe ou entende situações óbvias. No contexto do exemplo fornecido ("Aquele sujeito é muito alesado, não percebe nada."), ele é usado para descrever uma pessoa que é desatenta ou obtusa, incapaz de captar pistas ou realidades ao seu redor. Não há ambiguidade significativa nesse termo como em casos como "arretado" (que pode ser positivo ou negativo); aqui, o uso é predominantemente pejorativo e não apresenta múltiplos sentidos contrastantes no dialeto nordestino.
+
+### 2. Novo Exemplo
+"Não conta segredo pra ele, que o menino é alesado e vai espalhar tudo sem querer."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 7/93: 'Alfinin' ---
+Significado de Referência: Doce fino feito da rapadura.
+Exemplo de Referência: Na festa junina, comi um alfinin delicioso.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+O termo "alfinin" (ou "alfenim", em sua forma mais padrão) é uma expressão típica do dialeto nordestino do Brasil, referindo-se a um doce tradicional feito de açúcar derretido, puxado e aerado até ficar branco e crocante, semelhante a uma bala ou torrone. No contexto do exemplo ("Na festa junina, comi um alfinin delicioso."), ele é usado para descrever uma guloseima comum em festas juninas, evocando tradições culturais do Nordeste. Não há múltiplos significados ou ambiguidade significativa nesse caso, ao contrário de termos como "arretado" (que pode ser positivo ou negativo). O uso é puramente literal, associado a algo comestível e prazeroso.
+
+### 2. Novo Exemplo
+"Na barraca da feira, comprei um alfinin fresquinho para adoçar o dia."
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 8/93: 'Amarrado' ---
+Significado de Referência: Pão-duro, mesquinho, avarento.
+Exemplo de Referência: Ele é tão amarrado que não gasta um centavo.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "amarrado" é usado de forma coloquial para descrever alguém que é avarento, mesquinho ou pão-duro, ou seja, uma pessoa extremamente econômica que evita gastar dinheiro desnecessariamente. No contexto do exemplo fornecido ("Ele é tão amarrado que não gasta um centavo."), isso reforça a ideia de alguém que "amarra" o dinheiro, não o soltando por nada. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "irritado" quanto "legal" ou "esperto"), "amarrado" nesse dialeto não apresenta ambiguidade significativa; seu uso principal é pejorativo e relacionado à avareza, sem variações positivas ou neutras comuns.
+
+### 2. Novo Exemplo
+"Minha tia é tão amarrada que guarda até o papel de bala pra reutilizar."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 9/93: 'Amofinado' ---
+Significado de Referência: Aborrecido, chateado.
+Exemplo de Referência: Ele ficou amofinado porque não pôde ir à festa.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "amofinado" é uma variação regional de "amofinado" ou "amofinado", que significa chateado, aborrecido, decepcionado ou triste por algo que não saiu como esperado. No contexto do exemplo ("Ele ficou amofinado porque não pôde ir à festa."), ele expressa um sentimento de frustração ou decepção pela impossibilidade de participar de um evento desejado. Não há ambiguidade significativa nesse termo; ele é predominantemente negativo e não apresenta múltiplos significados como em casos como "arretado" (que pode ser positivo ou negativo). É uma expressão coloquial comum no Nordeste, derivada de "amofinar", que remete a se sentir "murchinho" ou desanimado.
+
+### 2. Novo Exemplo
+"Ela ficou amofinada quando descobriu que o show foi cancelado por causa da chuva."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 10/93: 'Amostrado' ---
+Significado de Referência: Exibido, pessoa que gosta de mostrar o que tem.
+Exemplo de Referência: Comprou um carro novo e agora vive amostrado pela cidade.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "amostrado" (ou "amostrada", dependendo do gênero) é usado para descrever alguém que se exibe de forma ostensiva, chamando atenção para si mesmo ou para algo que possui, muitas vezes com conotação de vaidade excessiva ou presunção. No contexto do exemplo fornecido ("Comprou um carro novo e agora vive amostrado pela cidade."), refere-se a uma pessoa que está ostentando o carro novo, desfilando pela cidade para ser notada e admirada, como se estivesse se gabando. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "irritado" quanto "legal" ou "esperto"), "amostrado" não apresenta ambiguidade significativa no nordeste; seu uso é predominantemente pejorativo, implicando uma crítica à falta de humildade, sem variações positivas comuns.
+
+### 2. Novo Exemplo
+"Depois que ganhou na loteria, ele ficou amostrado, contando vantagem pra todo mundo no bar."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 11/93: 'Aperrear' ---
+Significado de Referência: Incomodar, encher o saco, perturbar.
+Exemplo de Referência: Pare de me aperrear com essa conversa!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "aperrear" é um verbo que significa importunar, incomodar, atormentar ou chatear alguém de forma persistente, muitas vezes causando irritação ou desconforto. Ele deriva do verbo "aperrear", que originalmente se refere a cães que perseguem ou mordem (como em "aperrear um animal"), mas no uso coloquial nordestino, é aplicado a situações humanas para descrever uma ação de perturbar ou encher a paciência de alguém. No contexto do exemplo ("Pare de me aperrear com essa conversa!"), o significado é claramente o de "incomodar" ou "perturbar" com uma conversa indesejada. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "irritado" quanto "excelente"), "aperrear" não apresenta ambiguidade significativa no dialeto nordestino; seu uso é predominantemente negativo e relacionado a incômodo, sem conotações positivas comuns.
+
+### 2. Novo Exemplo
+"Não aperreie o menino enquanto ele tá estudando, deixe ele em paz!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 12/93: 'Arre Égua!' ---
+Significado de Referência: Interjeição que pode expressar alegria, surpresa ou irritação.
+Exemplo de Referência: Arre égua, que calor da gota!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+"Arre égua" é uma interjeição típica do dialeto nordestino do Brasil, usada para expressar surpresa, espanto, admiração ou frustração. Ela funciona como uma exclamação equivalente a "Caramba!", "Puxa vida!" ou "Nossa!" em português padrão. No contexto do exemplo ("Arre égua, que calor da gota!"), o termo transmite uma reação de reclamação ou incredulidade diante de algo intenso ou incômodo, como um calor excessivo ("da gota" é outra expressão nordestina que significa "danado" ou "intenso"). Diferente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom/excelente" quanto "irritado"), "arre égua" não apresenta ambiguidade significativa; seu significado varia ligeiramente pelo tom e contexto, mas sempre como uma expressão de ênfase emocional, sem conotações positivas ou negativas inerentes ao termo em si.
+
+### 2. Novo Exemplo
+"Arre égua, que gol bonito foi esse do time!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 13/93: 'Arretado' ---
+Significado de Referência: 1. Muito bom, excelente, corajoso. 2. Irritado, com raiva.
+Exemplo de Referência: 1. Esse filme é arretado! 2. Hoje eu tô arretado com você.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "arretado" é uma expressão regional com múltiplos significados, dependendo do contexto. Ele pode ser usado de forma positiva para indicar algo excelente, legal, impressionante ou de alta qualidade, como no primeiro exemplo ("Esse filme é arretado!"), onde significa "Esse filme é ótimo!" ou "Esse filme é demais!". Por outro lado, pode ter um sentido negativo, referindo-se a alguém que está bravo, irritado ou zangado, como no segundo exemplo ("Hoje eu tô arretado com você."), que significa "Hoje eu tô bravo com você." ou "Hoje eu tô irritado com você.". Essa ambiguidade surge porque o termo deriva de "arretar" (que pode implicar intensidade), e o significado é determinado pelo tom, contexto e expressões acompanhantes. Em resumo, "arretado" é polissêmico: positivo para qualidades admiráveis e negativo para estados emocionais de raiva.
+
+### 2. Novo Exemplo
+"Essa festa foi arretada, dançamos até o sol raiar!"
+
+### 3. Análise de Sentimento
+Ambíguo
+------------------------------
+
+--- AVALIANDO TERMO 14/93: 'Arribar' ---
+Significado de Referência: Partir, ir embora.
+Exemplo de Referência: A festa acabou, vamos arribar.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "arribar" é uma gíria informal que significa "ir embora", "partir" ou "sair de um lugar". No contexto do exemplo fornecido ("A festa acabou, vamos arribar."), ele é usado para sugerir a saída ou o fim de uma atividade, de forma descontraída e cotidiana. Diferentemente de termos como "arretado" (que pode ter ambiguidade entre "bom" e "irritado"), "arribar" não apresenta múltiplos significados ambíguos nesse dialeto; seu uso é consistentemente relacionado a movimento de partida, com origens possivelmente ligadas a expressões rurais ou náuticas (como "arribar" em contextos de navegação, significando "chegar à costa", mas adaptado para "ir embora" no nordeste).
+
+### 2. Novo Exemplo
+"Já comi demais nesse churrasco, vamos arribar antes que chova."
+
+### 3. Análise de Sentimento
+Neutro.
+------------------------------
+
+--- AVALIANDO TERMO 15/93: 'Arrodiar (ou Arrudiar)' ---
+Significado de Referência: Dar a volta, contornar.
+Exemplo de Referência: Para chegar lá, é preciso arrodiar o morro.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+O termo "arrodiar" (ou "arrudiar") é uma variação coloquial e regional do verbo "rodear" no dialeto nordestino do Brasil, especialmente comum em áreas rurais ou interioranas do Nordeste. Ele significa contornar, dar a volta ao redor de algo, ou circundar um obstáculo para evitar passar diretamente por ele. No contexto do exemplo fornecido ("Para chegar lá, é preciso arrodiar o morro."), o termo indica a necessidade de contornar um morro (colina ou montanha) para alcançar um destino, implicando uma rota indireta ou mais longa. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "excelente" quanto "irritado"), "arrodiar" não apresenta ambiguidade significativa nesse dialeto; seu uso é predominantemente literal e prático, sem conotações positivas ou negativas inerentes.
+
+### 2. Novo Exemplo
+"Eu tive que arrodiar a cerca pra pegar o atalho pro rio, senão demorava mais."
+
+### 3. Análise de Sentimento
+Neutro.
+------------------------------
+
+--- AVALIANDO TERMO 16/93: 'Assuntar' ---
+Significado de Referência: Prestar atenção.
+Exemplo de Referência: Assunta bem no que eu vou te dizer.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "assuntar" é uma variação regional do verbo "assuntar", que deriva de "assunto" e é usado de forma coloquial. No contexto do exemplo fornecido ("Assunta bem no que eu vou te dizer."), "assunta" é a forma imperativa (como "assunte" ou "assuntai"), significando "preste atenção" ou "ouça com atenção". É uma instrução para que a pessoa escute algo com cuidado, semelhante a "escuta bem" ou "presta atenção" em português padrão. 
+
+Há uma possível ambiguidade em outros contextos: "assuntar" também pode significar "conversar sobre algo", "tratar de um assunto" ou até "fofocar" (como em "assuntar a vida alheia"). No entanto, no exemplo dado, o significado predominante é o de "prestar atenção", sem ambiguidade clara, pois o contexto enfatiza a escuta atenta ao que será dito.
+
+### 2. Novo Exemplo
+"Assunta aí no rádio que o jogo vai começar agora."
+
+### 3. Análise de Sentimento
+Neutro.
+------------------------------
+
+--- AVALIANDO TERMO 17/93: 'Avalie' ---
+Significado de Referência: Imagine (usado como figura de linguagem).
+Exemplo de Referência: Avalie a confusão que isso vai dar!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "Avalie" é usado como uma interjeição ou expressão coloquial que significa "imagine" ou "pense só", servindo para enfatizar uma situação, frequentemente com tom de surpresa, admiração ou preocupação. No contexto do exemplo ("Avalie a confusão que isso vai dar!"), ele destaca a magnitude de um problema ou consequência, equivalendo a "Imagine só a bagunça que isso vai causar!". Não há ambiguidade significativa aqui, como em termos como "arretado" (que pode ser positivo ou negativo); "Avalie" é consistentemente uma forma de chamar atenção para algo notável, mas pode variar em tom dependendo do contexto (ex.: espanto positivo ou negativo).
+
+### 2. Novo Exemplo
+"Avalie o tamanho do peixe que eu peguei no rio ontem!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 18/93: 'Avexado' ---
+Significado de Referência: Apressado, agoniado, irritado.
+Exemplo de Referência: Não me apresse, já estou avexado o suficiente.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "avexado" (ou variações como "avexado/avexada") é uma expressão regional que significa apressado, afobado, ansioso ou agitado, frequentemente com uma conotação de irritação ou estresse causado pela pressa. No contexto do exemplo fornecido ("Não me apresse, já estou avexado o suficiente"), ele transmite a ideia de alguém que já está suficientemente ansioso ou irritado por estar sendo pressionado, pedindo para não ser apressado ainda mais. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "irritado" quanto "excelente"), "avexado" não apresenta grande ambiguidade no nordeste: seu uso é predominantemente negativo, ligado a uma sensação de desconforto ou impaciência, sem variações positivas comuns. É uma palavra derivada de "vexado" (irritado), mas adaptada ao sotaque e vocabulário local, comum em estados como Ceará, Pernambuco ou Bahia.
+
+### 2. Novo Exemplo
+"Para de me chamar toda hora, tô avexado com esse trabalho que não acaba!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 19/93: 'Avoar' ---
+Significado de Referência: Jogar fora, arremessar.
+Exemplo de Referência: Avia esse lixo no mato.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+ERRO na chamada da API xAI (Grok): HTTPSConnectionPool(host='api.x.ai', port=443): Read timed out. (read timeout=30)
+------------------------------
+
+--- AVALIANDO TERMO 20/93: 'Azuretado' ---
+Significado de Referência: Confuso, desorientado.
+Exemplo de Referência: Ele ficou todo azuretado com a notícia.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+ERRO na chamada da API xAI (Grok): HTTPSConnectionPool(host='api.x.ai', port=443): Read timed out. (read timeout=30)
+------------------------------
+
+--- AVALIANDO TERMO 21/93: 'Baixa da Égua' ---
+Significado de Referência: Lugar muito distante, de difícil acesso.
+Exemplo de Referência: Ele mora lá na baixa da égua.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, a expressão "baixa da égua" é uma gíria idiomática que se refere a um lugar muito distante, remoto ou isolado, equivalente a expressões como "no fim do mundo", "no cu do mundo" ou "no meio do nada". Ela é usada para enfatizar a distância excessiva ou a inacessibilidade de um local, frequentemente com um tom humorístico, exagerado ou depreciativo, sugerindo que o lugar é inconveniente ou pouco atraente. No contexto do exemplo ("Ele mora lá na baixa da égua."), o termo indica que a residência da pessoa está em uma área extremamente afastada, possivelmente rural ou periférica. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando "bom" ou "irritado"), "baixa da égua" não apresenta ambiguidade significativa; seu uso é consistentemente ligado à noção de distância extrema, sem variações positivas ou neutras comuns.
+
+### 2. Novo Exemplo
+"A festa vai ser lá na baixa da égua, vai demorar horas pra chegar!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 22/93: 'Baitola' ---
+Significado de Referência: Termo pejorativo para homossexual masculino.
+Exemplo de Referência: (Uso pejorativo, importante para detecção de discurso de ódio).
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "baitola" é uma gíria pejorativa usada para se referir a um homem homossexual ou a alguém perceived como efeminado, frequentemente com conotações de insulto ou depreciação. É semelhante a termos como "viado" ou "bicha" em outros contextos brasileiros, e seu uso é comum em expressões de preconceito ou homofobia. O exemplo fornecido destaca seu caráter pejorativo, o que o torna relevante para detecção de discurso de ódio, pois pode promover estigmatização ou discriminação baseada em orientação sexual. Diferentemente de termos como "arretado" (que pode ser positivo ou negativo dependendo do contexto), "baitola" não apresenta ambiguidade significativa: seu significado é consistentemente negativo e ofensivo, sem variações positivas ou neutras conhecidas no dialeto nordestino.
+
+### 2. Novo Exemplo
+"Aquele rapaz ali é um baitola mesmo, num guenta nem carregar uma sacola pesada sem reclamar."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 23/93: 'Batoré' ---
+Significado de Referência: Pessoa de baixa estatura.
+Exemplo de Referência: Aquele batoré é valente que só ele.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+ERRO na chamada da API xAI (Grok): HTTPSConnectionPool(host='api.x.ai', port=443): Read timed out. (read timeout=30)
+------------------------------
+
+--- AVALIANDO TERMO 24/93: 'Bexiga' ---
+Significado de Referência: Coisa ruim, desagradável; usado em pragas.
+Exemplo de Referência: Que calor da bexiga!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "bexiga" pode ter múltiplos significados dependendo do contexto. Em português padrão, "bexiga" refere-se à bexiga urinária (órgão do corpo) ou a um balão inflável (como os usados em festas). No entanto, no exemplo "Que calor da bexiga!", o termo é usado como uma expressão coloquial e regional para intensificar uma reclamação ou surpresa, funcionando como um eufemismo ou xingamento leve. Aqui, "da bexiga" é equivalente a "danado", "do cão" ou "do caramba", implicando algo excessivo, irritante ou infernal. Não há ambiguidade significativa no contexto do exemplo, pois ele claramente expressa frustração com o calor intenso, sem se referir ao órgão ou ao balão. Essa uso é comum no Nordeste para evitar palavrões mais fortes, adicionando um tom humorístico ou regional à linguagem cotidiana.
+
+### 2. Novo Exemplo
+"Essa fila da bexiga no banco tá me deixando louco!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 25/93: 'Bixiga-lixa' ---
+Significado de Referência: Pessoa encrenqueira, agitadora.
+Exemplo de Referência: Cuidado com ele, é um bixiga-lixa.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "bixiga-lixa" (ou variações como "bicha-lixa") é uma gíria pejorativa usada para descrever uma pessoa falsa, traiçoeira ou não confiável, que pode trair ou prejudicar os outros de forma dissimulada. No contexto do exemplo ("Cuidado com ele, é um bixiga-lixa."), ele transmite a ideia de alguém perigoso ou ardiloso, como um "dedo-duro" ou "traidor", que não merece confiança. Não há ambiguidade significativa nesse termo; ele é consistentemente negativo e não possui significados positivos ou neutros em contextos semelhantes. Pode ser uma variação fonética de "bicha lixa", onde "bicha" é um termo depreciativo para homossexual (com conotações negativas em gírias antigas) e "lixa" implica algo que "raspa" ou irrita, reforçando a noção de uma personalidade abrasiva e traiçoeira.
+
+### 2. Novo Exemplo
+"Não conta segredo praquele sujeito, ele é um bixiga-lixa e vai espalhar tudo pros outros."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 26/93: 'Brenha' ---
+Significado de Referência: Lugar distante, de difícil acesso, matagal fechado.
+Exemplo de Referência: Ele se escondeu na brenha.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "brenha" refere-se a uma área de vegetação densa, matagal espesso ou mata fechada, frequentemente associada a regiões selvagens, como florestas ou brejos cheios de plantas e arbustos. No contexto do exemplo ("Ele se escondeu na brenha."), o significado é literal: um local de difícil acesso e visibilidade, ideal para se ocultar. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "excelente" quanto "irritado"), "brenha" não apresenta ambiguidade significativa no dialeto nordestino; seu uso é predominantemente descritivo e neutro, sem conotações positivas ou negativas inerentes.
+
+### 2. Novo Exemplo
+"As cabras se perderam na brenha durante a seca, e o vaqueiro teve que procurá-las o dia todo."
+
+### 3. Análise de Sentimento
+Neutro.
+------------------------------
+
+--- AVALIANDO TERMO 27/93: 'Brocoió' ---
+Significado de Referência: Pessoa tola, idiota, demente.
+Exemplo de Referência: Aquele cara é um brocoió, não entende nada.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "brocoió" é uma gíria informal e pejorativa usada para descrever uma pessoa burra, tola, ignorante ou que demonstra pouca inteligência e compreensão. No contexto do exemplo fornecido ("Aquele cara é um brocoió, não entende nada."), ele reforça a ideia de alguém que não consegue assimilar informações ou raciocinar adequadamente, muitas vezes com um tom de deboche ou frustração. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "irritado" quanto "legal" ou "corajoso"), "brocoió" não apresenta ambiguidade significativa no nordestino: seu uso é consistentemente negativo e não possui conotações positivas conhecidas. Pode ser uma variação ou corruptela de palavras como "broco" (algo sem graça ou bobo), mas é comumente empregado para criticar a capacidade intelectual de alguém.
+
+### 2. Novo Exemplo
+"Não perca tempo discutindo com o Zé, ele é um brocoió e vai errar tudo de novo."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 28/93: 'Bucho' ---
+Significado de Referência: Barriga.
+Exemplo de Referência: Estou com o bucho cheio.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "bucho" é uma expressão coloquial e informal que se refere ao estômago ou à barriga, frequentemente usado para indicar saciedade ou o estado de estar cheio após uma refeição. No contexto do exemplo "Estou com o bucho cheio.", ele significa "Estou com a barriga cheia" ou "Estou satisfeito/saciado de comida", transmitindo a ideia de ter comido o suficiente (ou até demais). Esse uso é comum no Nordeste para descrever uma sensação física de plenitude alimentar, de forma descontraída e regional. Não há ambiguidade significativa nesse contexto, mas "bucho" pode ter outros significados em contextos diferentes, como na anatomia animal (referindo-se ao estômago de um boi ou tripa), ou metaforicamente para algo volumoso. No dialeto nordestino, o sentido principal é o corporal e alimentar, sem conotações negativas inerentes.
+
+### 2. Novo Exemplo
+"Depois daquela feijoada, fiquei com o bucho estufado o dia todo."
+
+### 3. Análise de Sentimento
+Neutro.
+------------------------------
+
+--- AVALIANDO TERMO 29/93: 'Bulir' ---
+Significado de Referência: Mexer com alguém, provocar, incomodar.
+Exemplo de Referência: Menino, não bula com o cachorro!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+ERRO na chamada da API xAI (Grok): HTTPSConnectionPool(host='api.x.ai', port=443): Read timed out. (read timeout=30)
+------------------------------
+
+--- AVALIANDO TERMO 30/93: 'Cabra' ---
+Significado de Referência: Indivíduo, sujeito (geralmente masculino).
+Exemplo de Referência: Aquele cabra é da peste.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "cabra" é uma gíria popular que originalmente se refere ao animal (cabra ou bode), mas é comumente usado de forma figurada para designar uma pessoa, geralmente um homem, com conotações de valentia, astúcia, ousadia ou simplesmente como sinônimo de "cara" ou "sujeito". No contexto do exemplo "Aquele cabra é da peste", o termo assume um tom pejorativo, referindo-se a alguém malicioso, perigoso ou de má índole, pois "da peste" é uma expressão nordestina que significa "ruim", "malvado" ou "da pior qualidade" (como algo associado à peste, ou seja, prejudicial). Há ambiguidade possível: em outros contextos, "cabra" pode ser neutro ou positivo (ex.: admirando a coragem de alguém, como "cabra macho"), mas aqui o modificador "da peste" o torna claramente negativo, destacando traços indesejáveis.
+
+### 2. Novo Exemplo
+"Aquele cabra é arretado no que faz, resolve qualquer problema rapidinho."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 31/93: 'Cacunda' ---
+Significado de Referência: Costas, dorso.
+Exemplo de Referência: Levei o saco de cimento na cacunda.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "cacunda" é uma expressão coloquial que se refere às costas, especialmente à parte superior das costas (como a região dos ombros ou a "corcunda"). No contexto do exemplo fornecido ("Levei o saco de cimento na cacunda."), ele é usado para indicar que algo está sendo carregado nas costas, de forma similar a "nas costas" ou "no lombo". Esse uso é comum em regiões rurais ou entre trabalhadores manuais no Nordeste, evocando uma imagem de esforço físico. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando "bom" ou "irritado"), "cacunda" não apresenta ambiguidade significativa nesse contexto: é direto e literal, sem variações comuns de sentido positivo/negativo. Em contextos mais amplos do português brasileiro, "cacunda" pode remeter a uma corcunda física (como em uma deformidade), mas no dialeto nordestino, o foco é no carregamento ou na anatomia das costas.
+
+### 2. Novo Exemplo
+"Vou carregar essa mala na cacunda até o ponto de ônibus, porque o carro quebrou."
+
+### 3. Análise de Sentimento
+Neutro.
+------------------------------
+
+--- AVALIANDO TERMO 32/93: 'Cafuringa' ---
+Significado de Referência: Coisa muito pequena.
+Exemplo de Referência: Que letra cafuringa, não consigo ler.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "cafuringa" é uma gíria usada para descrever algo que é malfeito, confuso, bagunçado ou desorganizado, muitas vezes com conotação de algo rabiscado ou difícil de compreender. No contexto do exemplo fornecido ("Que letra cafuringa, não consigo ler."), refere-se especificamente a uma caligrafia ou escrita ilegível, desleixada ou mal traçada, o que impede a leitura. Não há ambiguidade significativa nesse termo, como ocorre em palavras como "arretado" (que pode ser positivo ou negativo dependendo do contexto); "cafuringa" geralmente carrega uma nuance crítica ou depreciativa, sem variações positivas conhecidas.
+
+### 2. Novo Exemplo
+"Esse quarto tá todo cafuringa, com roupas jogadas por todo lado e nada no lugar."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 33/93: 'Cagado' ---
+Significado de Referência: Sortudo.
+Exemplo de Referência: Ele ganhou na loteria, que cabra cagado!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "cagado" tem um significado principal figurado e coloquial no contexto do exemplo fornecido ("Ele ganhou na loteria, que cabra cagado!"), onde é usado para expressar que alguém é extremamente sortudo ou afortunado. A expressão deriva de uma ideia humorística e popular de que a sorte "cagou" (defecou) sobre a pessoa, ou seja, ela foi "agraciada" de forma inesperada e abundante, como se a sorte fosse algo sujo ou aleatório. É uma gíria comum no Nordeste, equivalente a "sortudo" ou "cagado de sorte" em outros contextos brasileiros.
+
+Há ambiguidade possível, pois "cagado" também pode ter um significado literal: "defecado" ou "coberto de fezes" (como em algo sujo ou malcheiroso). No entanto, no exemplo, o contexto de ganhar na loteria torna claro o sentido positivo e idiomático de sorte, sem conotações negativas literais. Essa ambiguidade é comum em gírias nordestinas, onde palavras cotidianas ganham sentidos metafóricos.
+
+### 2. Novo Exemplo
+"Eita, esse menino achou um celular novinho na rua, que cabra cagado da gota!"
+
+### 3. Análise de Sent
+------------------------------
+
+--- AVALIANDO TERMO 34/93: 'Cambito' ---
+Significado de Referência: Perna fina.
+Exemplo de Referência: Ele tem uns cambitos que parecem dois gravetos.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "cambito" é uma gíria informal usada para se referir a pernas finas ou magras, especialmente as canelas ou pernas que parecem frágeis e delgadas. No contexto do exemplo fornecido ("Ele tem uns cambitos que parecem dois gravetos."), ele descreve pernas excessivamente magras, comparando-as a gravetos para enfatizar a magreza de forma exagerada e coloquial. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom" quanto "irritado"), "cambito" não apresenta ambiguidade significativa nesse dialeto; seu uso é predominantemente descritivo e pejorativo, associado à aparência física magra ou desproporcional, sem outros significados comuns.
+
+### 2. Novo Exemplo
+"Depois de tanto correr na seca, o menino ficou com uns cambitos fininhos que nem palito de dente."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 35/93: 'Cão chupando manga' ---
+Significado de Referência: Pessoa muito feia ou muito valente e destemida.
+Exemplo de Referência: Ele enfrentou o ladrão, parecia o cão chupando manga.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, a expressão "cão chupando manga" é uma gíria idiomática usada para descrever algo ou alguém com uma aparência feia, estranha, desajeitada ou ridícula. A imagem evoca um cachorro tentando chupar uma manga, o que resultaria em uma careta engraçada e pouco atraente, simbolizando desarmonia ou falta de graça. No contexto do exemplo ("Ele enfrentou o ladrão, parecia o cão chupando manga"), o termo sugere que a pessoa, ao confrontar o ladrão, assumiu uma postura ou expressão feroz, mas de forma cômica ou pouco elegante, como se estivesse "fazendo careta" de raiva ou determinação. Não há ambiguidade significativa aqui, pois o significado é predominantemente pejorativo ou humorístico, sem variações positivas como em expressões como "arretado" (que pode ser "bom" ou "irritado"). É uma metáfora visual comum no Nordeste para zombar de situações ou aparências desajeitadas.
+
+### 2. Novo Exemplo
+"Depois de cair na lama, ele se levantou todo sujo, parecendo o cão chupando manga, e todo mundo riu da cena."
+
+### 3. Análise de Sentimento
+Ambíguo
+------------------------------
+
+--- AVALIANDO TERMO 36/93: 'Caritó' ---
+Significado de Referência: Mulher que ficou solteira, que não se casou.
+Exemplo de Referência: A tia ficou no caritó.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "caritó" é uma expressão coloquial que se refere ao estado de solteirice prolongada, especialmente para pessoas (geralmente mulheres) que não casaram ou não encontraram um parceiro romântico, sendo vistas como "solteironas" ou "solteirões". Deriva de uma variação popular de "caridade" ou "caritó" (como em ficar na "caridade" dos outros, ou seja, sem um lar próprio via casamento), e é usado de forma humorística ou ligeiramente pejorativa em contextos tradicionais. No exemplo "A tia ficou no caritó", o significado é que a tia permaneceu solteira, não se casou ou não formou uma família. Não há ambiguidade significativa nesse termo; ele é bem específico ao contexto de solteirice involuntária ou prolongada, sem outros significados comuns no dialeto nordestino.
+
+### 2. Novo Exemplo
+"Depois de tantos namoros que não deram certo, o primo resolveu que ia ficar no caritó mesmo, sem pressa de casar."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 37/93: 'Catota' ---
+Significado de Referência: Secreção nasal ressecada.
+Exemplo de Referência: O menino estava com o dedo no nariz tirando catota.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "catota" é uma gíria popular que se refere ao muco nasal seco ou meleca, ou seja, aquela substância que se acumula no nariz e é removida com o dedo. No contexto do exemplo fornecido ("O menino estava com o dedo no nariz tirando catota."), ele descreve exatamente essa ação de extrair a meleca, muitas vezes de forma informal e cotidiana. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom" quanto "irritado"), "catota" não apresenta ambiguidade significativa nesse dialeto; seu uso é predominantemente literal e relacionado a algo nojento ou infantil, sem variações positivas ou neutras comuns.
+
+### 2. Novo Exemplo
+"Ô menino, para de ficar mexendo no nariz e tirando catota, isso é feio!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 38/93: 'Chapéu de touro' ---
+Significado de Referência: Chifre, pessoa traída.
+Exemplo de Referência: Ele nem desconfia que está usando um chapéu de touro.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, a expressão "chapéu de touro" é uma gíria idiomática que se refere a ser traído pelo parceiro amoroso, ou seja, "usar chifres" ou "ser corno". O termo evoca a imagem de chifres de touro como um "chapéu" simbólico, indicando infidelidade conjugal ou em um relacionamento. No contexto do exemplo ("Ele nem desconfia que está usando um chapéu de touro."), isso sugere que a pessoa está sendo enganada ou traída sem perceber, com um tom de ironia ou pena. Não há ambiguidade significativa ou múltiplos significados comuns nesse contexto; é uma expressão coloquial específica para traição, comum no nordeste, mas que pode variar ligeiramente em outras regiões do Brasil (onde "ser corno" é mais direto).
+
+### 2. Novo Exemplo
+"Depois da fofoca no bairro, todo mundo sabia que o Zé tava usando um chapéu de touro, mas ele ainda achava que tava tudo bem no casamento."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 39/93: 'Dar o grau' ---
+Significado de Referência: Fazer algo com capricho, aperfeiçoar.
+Exemplo de Referência: Vou dar o grau na limpeza da casa hoje.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "dar o grau" é uma expressão coloquial que significa caprichar, fazer algo com perfeição, dedicação ou um toque especial de qualidade. No contexto do exemplo fornecido ("Vou dar o grau na limpeza da casa hoje."), ele indica que a pessoa pretende realizar a limpeza de forma minuciosa, impecável ou com um nível elevado de cuidado, elevando o padrão da tarefa. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "excelente" quanto "irritado"), "dar o grau" não apresenta ambiguidade significativa no nordeste: é geralmente positivo e associado a excelência ou aprimoramento, sem conotações negativas comuns.
+
+### 2. Novo Exemplo
+"Vou dar o grau na receita de bolo da vovó pra impressionar a família no almoço de domingo."
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 40/93: 'Desembestado' ---
+Significado de Referência: Em alta velocidade, sem rumo, apressado.
+Exemplo de Referência: Ele saiu desembestado pela rua.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "desembestado" é usado para descrever algo ou alguém que age de forma descontrolada, apressada ou sem freios, como se estivesse correndo ou se movendo de maneira impulsiva e sem rumo. Deriva da ideia de um animal (como um cavalo) que sai "desembestado", ou seja, sem estar amarrado ou controlado, implicando falta de moderação ou excesso de velocidade/energia. No contexto do exemplo ("Ele saiu desembestado pela rua."), refere-se a alguém que saiu correndo de forma precipitada e desordenada pela rua, possivelmente em estado de agitação ou urgência. Diferentemente de termos como "arretado" (que pode ser positivo ou negativo dependendo do contexto), "desembestado" não apresenta ambiguidade significativa; seu tom é geralmente neutro a negativo, associado a descontrole ou imprudência, sem conotações positivas comuns.
+
+### 2. Novo Exemplo
+"O carro veio desembestado na estrada de terra, quase atropelando o pessoal."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 41/93: 'Diacho' ---
+Significado de Referência: Eufemismo para 'Diabo'.
+Exemplo de Referência: Que diacho é isso?
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, "diacho" é uma variação regional e branda da palavra "diabo" (ou "diacho" em algumas grafias), usada como interjeição para expressar surpresa, irritação, frustração ou confusão. No contexto do exemplo "Que diacho é isso?", o termo equivale a "Que diabos é isso?" ou "O que é isso, caramba?", indicando espanto ou questionamento sobre algo inesperado ou incompreensível. Não há ambiguidade significativa aqui, pois o significado principal é de ênfase emocional, semelhante a expressões como "droga" ou "puxa" em português padrão. Em outros contextos nordestinos, pode ser usado de forma mais leve para reclamar ou enfatizar, mas sempre com um tom coloquial e informal, sem conotações literais demoníacas.
+
+### 2. Novo Exemplo
+"Ô diacho, por que você não avisou que ia chover tanto hoje?"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 42/93: 'Empanzinado' ---
+Significado de Referência: De barriga cheia, estufado.
+Exemplo de Referência: Comi tanto que fiquei empanzinado.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "empanzinado" é uma expressão regional que significa estar com a barriga cheia ou inchada devido ao excesso de comida, transmitindo a ideia de saciedade extrema, muitas vezes com um tom de desconforto ou exagero. Deriva de "pança" (barriga), e é equivalente a "empanturrado" ou "cheio até não poder mais" no português padrão. No contexto do exemplo ("Comi tanto que fiquei empanzinado."), refere-se ao estado de ter comido demais, resultando em uma sensação de plenitude física. Não há ambiguidade significativa ou múltiplos significados comuns para esse termo; ele é usado principalmente nesse sentido literal e coloquial, sem conotações positivas ou negativas inerentes, mas o contexto pode influenciar o tom.
+
+### 2. Novo Exemplo
+"Depois do almoço de domingo na casa da vó, saí de lá todo empanzinado e sem conseguir me mexer."
+
+### 3. Análise de Sentimento
+Negativo (pois o exemplo transmite uma sensação de desconforto ou excesso, implicando que o ato de comer tanto resultou em um estado incômodo, como inchaço ou arrependimento).
+------------------------------
+
+--- AVALIANDO TERMO 43/93: 'Encarcar' ---
+Significado de Referência: Apertar com força.
+Exemplo de Referência: Encarque o botão para a campainha tocar.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, particularmente em regiões como o Ceará ou Pernambuco, "encarcar" é uma variação dialetal ou forma coloquial de "encostar", que significa "apoiar", "tocar levemente" ou "pressionar" algo contra uma superfície. No contexto do exemplo fornecido ("Encarque o botão para a campainha tocar."), o termo é usado no imperativo ("encarque") para indicar a ação de pressionar ou apertar o botão, de forma a ativá-lo, semelhante a "aperte" ou "toque" em português padrão. Não há ambiguidade significativa aqui, como no caso de termos como "arretado" (que pode ser positivo ou negativo); o significado é direto e prático, relacionado a uma ação física cotidiana. Fora desse contexto, "encarcar" pode ocasionalmente implicar "encalhar" ou "ficar preso", mas isso não se aplica ao exemplo.
+
+### 2. Novo Exemplo
+"Encarcou o pé na parede pra se equilibrar enquanto amarrava o sapato."
+
+### 3. Análise de Sentimento
+Neutro.
+------------------------------
+
+--- AVALIANDO TERMO 44/93: 'Enxerido' ---
+Significado de Referência: Intrometido, metido.
+Exemplo de Referência: Deixe de ser enxerido e cuide da sua vida.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+O termo "enxerido" no dialeto nordestino do Brasil refere-se a alguém intrometido, bisbilhoteiro ou que se envolve em assuntos alheios sem ser convidado, muitas vezes com uma conotação de curiosidade excessiva ou falta de discrição. No contexto do exemplo fornecido ("Deixe de ser enxerido e cuide da sua vida."), ele é usado para repreender uma pessoa por se meter na vida dos outros, enfatizando a necessidade de respeitar a privacidade alheia. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "irritado" quanto "excelente" dependendo do contexto), "enxerido" não apresenta ambiguidade significativa no nordestino: seu significado é consistentemente negativo, associado a uma característica indesejada, embora possa variar em intensidade (de leve curiosidade a intromissão invasiva). É uma palavra comum em todo o Brasil, mas no Nordeste ganha um tom mais coloquial e expressivo, frequentemente usada em conversas informais para criticar comportamentos sociais.
+
+### 2. Novo Exemplo
+"A vizinha é tão enxerida que fica espiando pela janela pra saber o que acontece na casa dos outros."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 45/93: 'Estrambólico' ---
+Significado de Referência: Esquisito, extravagante.
+Exemplo de Referência: Ele apareceu com uma roupa estrambólica.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "estrambólico" (ou variações como "estrambótico") é usado para descrever algo que é estranho, extravagante, bizarro ou fora do comum, muitas vezes com uma conotação de exagero ou excentricidade. No contexto do exemplo ("Ele apareceu com uma roupa estrambólica."), refere-se a uma vestimenta que chama atenção por ser peculiar, chamativa ou inadequada, como algo mal combinado ou excessivamente ousado. Diferente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom" quanto "irritado"), "estrambólico" não apresenta grande ambiguidade no nordeste: é geralmente pejorativo ou neutro, destacando o aspecto incomum ou ridículo, sem conotações positivas claras. É uma palavra de origem portuguesa, adaptada ao falar regional, e pode ser sinônimo de "esquisito" ou "extravagante" em contextos informais.
+
+### 2. Novo Exemplo
+"Aquele carro tunado tava estrambólico, com luzes piscando e adesivos por todo lado."
+
+### 3. Análise de Sentimento
+Negativo. (O termo transmite uma ideia de estranheza ou inadequação na roupa, sugerindo crítica ou surpresa desconfortável, sem elementos positivos evident
+------------------------------
+
+--- AVALIANDO TERMO 46/93: 'Estribado' ---
+Significado de Referência: Com muito dinheiro, rico.
+Exemplo de Referência: Depois que ganhou a herança, ele ficou estribado.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "estribado" é usado de forma coloquial para descrever alguém que está bem de vida financeiramente, ou seja, rico, abastado ou com boa situação econômica. Ele deriva da ideia de "estribo" (apoio ou suporte, como no estribo de uma sela), simbolizando que a pessoa tem um "apoio" sólido, geralmente dinheiro ou bens. No contexto do exemplo fornecido ("Depois que ganhou a herança, ele ficou estribado."), o significado é que a pessoa passou a ser rica ou financeiramente estável após receber a herança. Não há ambiguidade significativa nesse termo no dialeto nordestino, ao contrário de palavras como "arretado" (que pode ser positivo ou negativo). No entanto, em alguns usos, pode carregar uma conotação sutil de arrogância ou presunção por causa da riqueza, dependendo do tom da conversa.
+
+### 2. Novo Exemplo
+"Desde que abriu o negócio próprio, o rapaz tá estribado e não precisa mais pedir ajuda pra ninguém."
+
+### 3. Análise de Sentimento
+Ambíguo
+------------------------------
+
+--- AVALIANDO TERMO 47/93: 'Folote' ---
+Significado de Referência: Frouxo, largo.
+Exemplo de Referência: A calça está folote na cintura.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "folote" é uma variação regional e informal de "folgado", que significa algo frouxo, largo ou solto, especialmente quando se refere a roupas ou objetos que não se ajustam bem. No contexto do exemplo ("A calça está folote na cintura."), isso indica que a calça está larga ou frouxa na região da cintura, possivelmente precisando de um ajuste ou cinto para ficar mais justa. 
+
+Há uma ambiguidade possível com o termo "folgado" (e suas variações como "folote"), que em outros contextos nordestinos pode significar "preguiçoso" ou "ousado/abusado" (ex.: uma pessoa folgada que se aproveita dos outros). No entanto, no exemplo fornecido, o significado é claramente o de "largo/frouxo", ligado a um objeto físico, e não a uma característica pessoal. Essa ambiguidade depende do contexto: para roupas ou itens, é físico; para pessoas, é comportamental.
+
+### 2. Novo Exemplo
+"Essa blusa tá folote nas mangas, vou precisar apertar um pouco."
+
+### 3. Análise de Sentimento
+Negativo. (O termo sugere um problema ou incômodo, como uma calça que não se ajusta bem, implicando desconforto ou necessidade de
+------------------------------
+
+--- AVALIANDO TERMO 48/93: 'Fresco/Frescar' ---
+Significado de Referência: Fazer manha, brincadeira boba, provocação.
+Exemplo de Referência: Deixe de frescar, isso não tem graça.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+ERRO na chamada da API xAI (Grok): HTTPSConnectionPool(host='api.x.ai', port=443): Read timed out. (read timeout=30)
+------------------------------
+
+--- AVALIANDO TERMO 49/93: 'Fulero' ---
+Significado de Referência: De má qualidade, vagabundo, sem valor.
+Exemplo de Referência: Que relógio fulero, quebrou no primeiro dia.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "fulero" é uma gíria informal usada para descrever algo de má qualidade, ruim, falsificado, de aparência feia ou de pouca durabilidade. No contexto do exemplo fornecido ("Que relógio fulero, quebrou no primeiro dia."), ele enfatiza a baixa qualidade do relógio, destacando sua fragilidade ou defeito precoce, o que transmite uma conotação de decepção ou crítica. Diferentemente de termos como "arretado" (que pode ser positivo, significando "bom" ou "legal", ou negativo, como "irritado"), "fulero" não apresenta ambiguidade significativa no Nordeste: seu uso é predominantemente negativo, sem variações positivas comuns. Em contextos mais amplos do português brasileiro, pode ocasionalmente se referir a algo falso ou adulterado (como um produto pirata), mas no dialeto nordestino, o foco é na qualidade inferior.
+
+### 2. Novo Exemplo
+"Não vou nessa festa, o som tá fulero e ninguém dança direito."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 50/93: 'Futucar' ---
+Significado de Referência: Cutucar, mexer em algo insistentemente.
+Exemplo de Referência: Pare de futucar a ferida.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, "futucar" é uma variação regional e informal do verbo "cutucar" (ou "futricar" em algumas pronúncias), que significa mexer, remexer, cutucar ou tocar repetidamente em algo, muitas vezes de forma insistente ou irritante. No contexto do exemplo "Pare de futucar a ferida.", o termo refere-se a cutucar ou mexer em uma ferida física (como uma lesão na pele), o que pode piorar a dor ou o processo de cicatrização. Metaforicamente, pode se estender a "remexer" em assuntos delicados ou dolorosos do passado, como reviver uma mágoa emocional. Não há ambiguidade significativa como em termos como "arretado" (que pode ser positivo ou negativo); "futucar" é geralmente neutro ou negativo, dependendo do contexto, mas sempre implica uma ação de interferência ou manipulação.
+
+### 2. Novo Exemplo
+"Ô menino, pare de futucar nesse formigueiro que as formigas vão te picar todo!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 51/93: 'Fuzuê' ---
+Significado de Referência: Barulho, confusão, agitação.
+Exemplo de Referência: A festa na rua vizinha fez o maior fuzuê.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "fuzuê" é uma gíria popular que significa confusão, tumulto, bagunça ou agitação, frequentemente associada a barulho excessivo ou alvoroço. No contexto do exemplo ("A festa na rua vizinha fez o maior fuzuê."), ele se refere a um grande rebuliço ou barulheira causada pela festa, destacando o aspecto de desordem ou animação intensa. O termo pode ter conotações positivas (como em uma festa animada e divertida) ou negativas (como em uma perturbação incômoda), dependendo do tom e do contexto. Não há ambiguidade inerente como em termos como "arretado" (que pode ser "bom" ou "irritado"), mas o "fuzuê" é flexível: pode descrever algo caótico de forma leve e humorística no nordeste, sem múltiplos significados distintos.
+
+### 2. Novo Exemplo
+"Quando o time ganhou o jogo, a torcida armou um fuzuê danado na praça da cidade."
+
+### 3. Análise de Sentimento
+Ambíguo. (O termo pode transmitir uma visão positiva de animação e diversão da festa, mas também uma conotação negativa de incômodo ou perturbação pelo barulho, dependendo da interpretação do falante
+------------------------------
+
+--- AVALIANDO TERMO 52/93: 'Gaiato' ---
+Significado de Referência: Pessoa cheia de gracinhas, engraçadinho.
+Exemplo de Referência: Aquele menino é muito gaiato, vive fazendo piada.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "gaiato" é comumente usado para descrever alguém que é brincalhão, engraçado ou que gosta de fazer piadas e gracinhas, muitas vezes de forma leve e descontraída. No contexto do exemplo fornecido ("Aquele menino é muito gaiato, vive fazendo piada."), ele se refere a uma pessoa (neste caso, um menino) que é espirituosa e vive contando piadas, transmitindo uma ideia de vivacidade e humor. No entanto, o termo pode apresentar ambiguidade dependendo do tom e do contexto: em alguns casos, pode carregar uma conotação negativa, implicando que a pessoa é atrevida, insolente ou malandra, como alguém que faz graça de forma inadequada ou inconveniente. Essa dualidade é comum no Nordeste, onde "gaiato" pode ser afetuoso (positivo) ou reprovador (negativo), similar a expressões como "arretado", que pode significar tanto "bom" quanto "irritado".
+
+### 2. Novo Exemplo
+"Esse rapaz é gaiato demais, sempre inventa uma história engraçada pra animar a roda de conversa."
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 53/93: 'Galego' ---
+Significado de Referência: Pessoa loira ou de pele muito clara.
+Exemplo de Referência: O filho dela nasceu galego de olho azul.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "galego" é comumente usado para descrever uma pessoa de pele clara, cabelos loiros ou traços físicos associados a ascendência europeia (como olhos claros). Não se refere necessariamente a alguém da Galícia (Espanha), mas é um apelido ou adjetivo informal e afetivo para destacar aparência física. No contexto do exemplo ("O filho dela nasceu galego de olho azul."), o termo significa "loiro" ou "de pele clara", enfatizando as características do bebê ao nascer, como cabelos claros e olhos azuis. Não há ambiguidade significativa nesse uso, pois é um significado regional consolidado no Nordeste, embora em outros contextos brasileiros ou internacionais "galego" possa se referir a algo relacionado à Galícia, o que não se aplica aqui.
+
+### 2. Novo Exemplo
+"Aquele menino galego do interior é bom de bola e joga no time da escola."
+
+### 3. Análise de Sentimento
+Neutro. (O termo é usado de forma descritiva e factual para caracterizar a aparência do bebê, sem conotações emocionais fortes positivas ou negativas, embora possa implicar uma observação notável ou admirada no contexto cultural nordestino.)
+------------------------------
+
+--- AVALIANDO TERMO 54/93: 'Gastura' ---
+Significado de Referência: Sensação desagradável, enjoo, aflição.
+Exemplo de Referência: Ficar naquele barco me deu uma gastura.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+ERRO na chamada da API xAI (Grok): HTTPSConnectionPool(host='api.x.ai', port=443): Read timed out. (read timeout=30)
+------------------------------
+
+--- AVALIANDO TERMO 55/93: 'Gota-serena' ---
+Significado de Referência: Expressão de irritação, praga.
+Exemplo de Referência: Mas que gota-serena, perdi a chave de novo!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "gota-serena" (ou "gota serena") é uma expressão popular usada como interjeição para expressar frustração, raiva ou aborrecimento, equivalente a "que droga", "que porcaria" ou "maldito". Ela tem origem no termo médico antigo "gota serena", que se refere à catarata (uma doença ocular que causa cegueira gradual), mas no uso coloquial nordestino, evoluiu para um eufemismo ou xingamento leve, evitando palavrões mais fortes. No contexto do exemplo ("Mas que gota-serena, perdi a chave de novo!"), o termo indica irritação com uma situação recorrente e azarada, como um contratempo. Não há ambiguidade significativa aqui, pois o significado é predominantemente negativo e expressivo de descontentamento, sem variações positivas ou neutras comuns nesse dialeto.
+
+### 2. Novo Exemplo
+"Gota-serena, esqueci o guarda-chuva e agora tá chovendo cântaros!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 56/93: 'Guenzo' ---
+Significado de Referência: Magro, esquelético.
+Exemplo de Referência: O cachorro estava guenzo de fome.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "guenzo" é uma variação regional (possivelmente derivada de "guenzo" ou influências locais) que significa magro, enfraquecido, debilitado ou esquelético, geralmente devido a fome, doença ou privação. No contexto do exemplo fornecido ("O cachorro estava guenzo de fome."), ele descreve um estado de fraqueza física extrema causado pela falta de alimento, transmitindo a ideia de algo ou alguém que está "seco" ou "mirrado" por necessidade. Não há ambiguidade significativa como em termos como "arretado" (que pode ser positivo ou negativo); "guenzo" é consistentemente usado de forma negativa ou descritiva para indicar debilidade, sem conotações positivas conhecidas.
+
+### 2. Novo Exemplo
+"Após meses sem chuva, o vaqueiro viu que o cavalo tava guenzo e precisando de capim fresco."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 57/93: 'Inhaca' ---
+Significado de Referência: Mau cheiro, odor forte (geralmente de suor).
+Exemplo de Referência: Depois do jogo, ele estava com uma inhaca terrível.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "inhaca" é uma gíria popular que se refere a um mau cheiro corporal, especialmente o fedor de suor ou axilas (semelhante a "catinga" em outros contextos regionais). No exemplo fornecido ("Depois do jogo, ele estava com uma inhaca terrível."), o termo é usado para descrever o odor desagradável resultante de esforço físico, como suor após uma atividade intensa. Não há ambiguidade significativa ou múltiplos significados nesse contexto; "inhaca" é consistentemente negativo e associado a algo repulsivo ou incômodo, sem conotações positivas como em termos como "arretado" (que pode ser "bom" ou "irritado"). É uma expressão coloquial comum no Nordeste, derivada de influências indígenas ou africanas na língua portuguesa brasileira.
+
+### 2. Novo Exemplo
+"Depois de trabalhar o dia todo no sol, o pedreiro chegou em casa com uma inhaca que dava pra sentir de longe."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 58/93: 'Invocado' ---
+Significado de Referência: Zangado, irritado; também pode ser algo complicado ou impressionante.
+Exemplo de Referência: Ele ficou invocado com a brincadeira. / Aquele carro é invocado.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "invocado" é uma expressão regional com múltiplos significados, dependendo do contexto, e apresenta ambiguidade semelhante a palavras como "arretado" (que pode ser positivo ou negativo). 
+
+- **Sentido negativo:** Refere-se a alguém que está irritado, zangado ou bravo. No exemplo "Ele ficou invocado com a brincadeira", significa que a pessoa se aborreceu ou se irritou com a piada ou provocação, como se estivesse "possuído" por raiva.
+  
+- **Sentido positivo ou admirativo:** Pode descrever algo ou alguém impressionante, valente, ousado, potente ou "top". No exemplo "Aquele carro é invocado", indica que o carro é maneiro, rápido, poderoso ou chamativo, como se fosse "invocado" no sentido de demoniacamente forte ou impressionante.
+
+A ambiguidade surge do contexto: o tom negativo é mais comum em situações emocionais (como raiva), enquanto o positivo é usado para elogiar qualidades ou objetos. Essa variação é típica do nordestino, influenciada por expressões coloquiais e regionais.
+
+### 2. Novo Exemplo
+"Não mexa com o Zé, ele é invocado e não leva desaforo pra casa."
+
+(Nesse exemplo, "invocado"
+------------------------------
+
+--- AVALIANDO TERMO 59/93: 'Jerimum' ---
+Significado de Referência: Abóbora.
+Exemplo de Referência: A sopa de jerimum estava uma delícia.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, "jerimum" é um termo regional que se refere à abóbora (Cucurbita moschata), um tipo de legume comum na culinária local, frequentemente usado em sopas, doces e pratos típicos. No contexto do exemplo fornecido ("A sopa de jerimum estava uma delícia."), o termo indica o ingrediente principal da sopa, destacando seu uso gastronômico. Diferentemente de palavras como "arretado" (que pode ser ambíguo, significando "bom" ou "irritado"), "jerimum" não apresenta ambiguidade significativa; seu significado é consistentemente ligado à abóbora, sem variações comuns em outros contextos no dialeto nordestino.
+
+### 2. Novo Exemplo
+"Na feira, comprei um jerimum grande para fazer doce com coco ralado."
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 60/93: 'Liso' ---
+Significado de Referência: Sem dinheiro, quebrado.
+Exemplo de Referência: Este mês eu estou liso, não posso sair.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "liso" é uma gíria informal usada para indicar que alguém está sem dinheiro, com os bolsos vazios ou em situação financeira apertada. No contexto do exemplo ("Este mês eu estou liso, não posso sair."), refere-se à falta de recursos financeiros que impede a pessoa de realizar atividades sociais ou de lazer. Esse uso é comum no Nordeste e em outras regiões do Brasil, derivando da ideia de algo "liso" como liso de grana, sem nada. Não há ambiguidade significativa nesse contexto, ao contrário de termos como "arretado" (que pode ser positivo ou negativo); aqui, "liso" é consistentemente negativo, associado a escassez financeira. Em outros contextos fora do dialeto, "liso" pode significar algo sem textura ou plano, mas no uso regional, prevalece o sentido econômico.
+
+### 2. Novo Exemplo
+"Depois de comprar o presente, fiquei liso e não deu pra ir na festa do amigo."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 61/93: 'Macambúzio' ---
+Significado de Referência: Tristonho, pensativo, melancólico.
+Exemplo de Referência: Ele anda macambúzio pelos cantos desde que ela viajou.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "macambúzio" é usado para descrever alguém que está abatido, melancólico, triste ou com uma expressão facial sombria e desanimada. No contexto do exemplo fornecido ("Ele anda macambúzio pelos cantos desde que ela viajou."), ele indica um estado de espírito deprimido ou taciturno, frequentemente associado a uma tristeza profunda ou desânimo, como se a pessoa estivesse "murcha" emocionalmente. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "irritado" quanto "excelente" dependendo do contexto), "macambúzio" não apresenta ambiguidade significativa no nordestino: seu uso é consistentemente negativo, relacionado a um humor abatido, e não varia para conotações positivas ou neutras.
+
+### 2. Novo Exemplo
+Depois de perder o emprego, Maria ficou macambúzia o dia todo, sem vontade de conversar com ninguém.
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 62/93: 'Mainha' ---
+Significado de Referência: Forma carinhosa de se referir à mãe.
+Exemplo de Referência: Mainha, a senhora quer um copo d'água?
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+O termo "Mainha" é uma variação regional e afetuosa do Nordeste do Brasil para "mãezinha" ou "mamãe", derivado de "mãe" com um diminutivo carinhoso. No contexto do exemplo ("Mainha, a senhora quer um copo d'água?"), ele é usado para se dirigir à mãe de forma respeitosa, atenciosa e familiar, combinando afeto com formalidade ao usar "a senhora". Diferente de termos como "arretado" (que pode ser ambíguo, significando "bom" ou "irritado"), "Mainha" não apresenta ambiguidade significativa: é consistentemente positivo e carinhoso, comum em estados como Bahia, Pernambuco e Ceará, refletindo laços familiares próximos no dialeto nordestino.
+
+### 2. Novo Exemplo
+"Mainha, eu preparei o almoço pra senhora, tá uma delícia!"
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 63/93: 'Mangar' ---
+Significado de Referência: Zombar, fazer piada de alguém.
+Exemplo de Referência: Eles vivem a mangar do sotaque dele.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "mangar" significa zombar, ridicularizar ou caçoar de alguém ou de algo, frequentemente de forma leve ou brincalhona, mas com um tom depreciativo. No contexto do exemplo fornecido ("Eles vivem a mangar do sotaque dele."), ele indica que as pessoas estão constantemente debochando ou fazendo graça do sotaque da pessoa mencionada, o que pode ser interpretado como uma forma de bullying sutil ou humor sarcástico. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom" quanto "irritado"), "mangar" não apresenta ambiguidade significativa no dialeto nordestino; seu uso é predominantemente para expressar zombaria, sem variações positivas ou neutras comuns.
+
+### 2. Novo Exemplo
+"Para de mangar da minha roupa velha, rapaz, que eu tô sem grana pra comprar nova!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 64/93: 'Massa' ---
+Significado de Referência: Legal, bom, ótimo.
+Exemplo de Referência: Que massa essa música!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "massa" é uma gíria informal usada para expressar aprovação ou admiração por algo, significando "legal", "bacana", "ótimo" ou "incrível". No contexto do exemplo "Que massa essa música!", ele indica que a música é considerada muito boa ou agradável. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "legal" quanto "irritado"), "massa" não apresenta ambiguidade significativa nesse dialeto: é predominantemente positivo e não carrega conotações negativas comuns. Fora do nordeste, "massa" pode ter outros significados (como "pasta" ou "multidão"), mas no contexto regional, refere-se a algo positivo.
+
+### 2. Novo Exemplo
+"Esse jogo de futebol ontem foi massa, o time jogou demais!"
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 65/93: 'Matuto' ---
+Significado de Referência: Pessoa do interior, da roça, com hábitos rústicos.
+Exemplo de Referência: Ele tem um jeito matuto de falar.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "matuto" refere-se principalmente a uma pessoa do interior rural, com maneiras simples, rústicas ou caipiras, muitas vezes associadas à vida no campo ou no "mato". No contexto do exemplo ("Ele tem um jeito matuto de falar."), ele descreve um estilo de fala característico dessa origem: direto, sem refinamentos urbanos, possivelmente com sotaque forte, gírias regionais ou expressões simples. O termo pode ter conotações ambíguas – por um lado, pode ser neutro ou positivo, evocando autenticidade, simplicidade e sabedoria popular; por outro, pode ser pejorativo, insinuando ingenuidade, grosseria ou falta de sofisticação. Essa ambiguidade depende do tom e do contexto cultural, similar a palavras como "arretado", que podem variar entre "bom" e "irritado".
+
+### 2. Novo Exemplo
+"Aquele matuto do sertão construiu uma casa inteira com as próprias mãos, sem precisar de engenheiro."
+
+### 3. Análise de Sentimento
+Ambíguo. (O termo pode ser interpretado como neutro ou positivo, destacando uma autenticidade rústica charmosa, mas também pode carregar um tom pejorativo, sugerindo falta de refinamento na fala.)
+------------------------------
+
+--- AVALIANDO TERMO 66/93: 'Moléstia' ---
+Significado de Referência: Doença; usado como praga ou interjeição de espanto/raiva.
+Exemplo de Referência: Que moléstia dos cachorros!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "moléstia" é uma interjeição ou expressão coloquial usada para expressar irritação, frustração ou raiva de forma branda, semelhante a "que diabos", "que porcaria" ou "que praga" em português padrão. No contexto do exemplo "Que moléstia dos cachorros!", ele transmite uma reclamação ou exasperação em relação aos cachorros, possivelmente por algo que eles fizeram (como latir excessivamente ou causar bagunça). 
+
+Em português padrão, "moléstia" significa "doença" ou "molestação", mas no nordeste, adquire um uso regional como exclamação leve, sem conotações médicas ou literais. Não há ambiguidade significativa aqui, pois o contexto claramente indica o sentido coloquial de irritação, e não o literal de "doença". No entanto, em raros casos, poderia ser usado de forma literal em contextos formais, mas isso é incomum no dialeto falado.
+
+### 2. Novo Exemplo
+"Que moléstia de trânsito nesse Recife, vou chegar atrasado de novo!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 67/93: 'Munganga' ---
+Significado de Referência: Careta, trejeito, palhaçada.
+Exemplo de Referência: O palhaço fazia munganga para as crianças.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "munganga" refere-se a caretas, palhaçadas, gracinhas ou comportamentos bobos e engraçados, geralmente com o intuito de divertir ou entreter alguém. No contexto do exemplo fornecido ("O palhaço fazia munganga para as crianças."), ele descreve ações lúdicas e cômicas, como fazer caretas ou gestos exagerados para provocar risos. Diferentemente de termos como "arretado" (que pode ser positivo, significando "bom" ou "legal", ou negativo, como "irritado"), "munganga" não apresenta ambiguidade significativa no nordeste: é predominantemente neutro a positivo, associado a diversão ou tolice, sem conotações negativas comuns.
+
+### 2. Novo Exemplo
+"A criança parou de chorar quando o tio começou a fazer munganga, imitando um macaco."
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 68/93: 'Muriçoca' ---
+Significado de Referência: Pernilongo, mosquito.
+Exemplo de Referência: Fui picado por uma muriçoca de noite.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, "muriçoca" é um termo regional usado para se referir a um mosquito, especialmente os de porte maior e mais incômodos, comuns em regiões quentes e úmidas. No contexto do exemplo ("Fui picado por uma muriçoca de noite."), o termo indica um inseto que pica e causa desconforto, equivalente ao "mosquito" no português padrão. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando "bom" ou "irritado"), "muriçoca" não apresenta ambiguidade significativa aqui; seu uso é direto e específico para o inseto, sem variações comuns de significado em contextos nordestinos.
+
+### 2. Novo Exemplo
+"Essa muriçoca tá zumbindo no meu ouvido a noite toda, vou ter que ligar o ventilador pra espantar ela."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 69/93: 'Oxente (Oxe)' ---
+Significado de Referência: Interjeição de surpresa, espanto, admiração.
+Exemplo de Referência: Oxente, você por aqui?
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+"Oxente" (ou sua variação mais curta "Oxe") é uma interjeição típica do dialeto nordestino do Brasil, usada principalmente para expressar surpresa, espanto, incredulidade ou admiração. No contexto do exemplo "Oxente, você por aqui?", o termo transmite uma surpresa leve e casual ao encontrar alguém de forma inesperada, equivalente a "Nossa!" ou "Puxa!" no português padrão, ou "Wow!" ou "Hey!" em inglês. Não há ambiguidade significativa nesse termo, ao contrário de expressões como "arretado" (que pode ser positivo ou negativo); "oxente" é consistentemente neutro em tom, variando apenas pelo contexto para indicar surpresa positiva (como alegria) ou neutra (mera constatação), mas raramente negativa.
+
+### 2. Novo Exemplo
+"Oxente, que bolo bonito você fez aí!"
+
+### 3. Análise de Sentimento
+Ambíguo
+------------------------------
+
+--- AVALIANDO TERMO 70/93: 'Painho' ---
+Significado de Referência: Forma carinhosa de se referir ao pai.
+Exemplo de Referência: Painho, me ajude aqui.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, "Painho" é uma forma carinhosa e afetiva de se referir ao pai, equivalente a "papai" ou "paizinho" em português padrão. É um diminutivo derivado de "pai", comum em regiões do Nordeste como Pernambuco, Ceará e Bahia, usado especialmente em contextos familiares para expressar proximidade, afeto ou intimidade. No exemplo "Painho, me ajude aqui.", o termo é empregado para chamar o pai de maneira informal e carinhosa, solicitando ajuda, sem ambiguidade aparente. Diferentemente de termos como "arretado" (que pode significar "bom", "irritado" ou "corajoso" dependendo do contexto), "Painho" não apresenta múltiplos significados nesse dialeto; seu uso é consistentemente afetivo e familiar.
+
+### 2. Novo Exemplo
+"Painho, conta aquela história engraçada de quando você era menino."
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 71/93: 'Pantim' ---
+Significado de Referência: Manha, frescura, queixume.
+Exemplo de Referência: Deixe de pantim e tome logo o remédio.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "pantim" (ou variações como "pantom") refere-se a uma atitude de manha, frescura, preguiça ou capricho desnecessário, muitas vezes associada a relutância em fazer algo simples ou obrigatório. No contexto do exemplo ("Deixe de pantim e tome logo o remédio."), ele implica uma repreensão por alguém estar evitando ou protelando uma ação por birra ou preguiça, como uma criança que resiste a tomar remédio. Diferentemente de termos ambíguos como "arretado" (que pode ser positivo ou negativo dependendo do contexto), "pantim" não apresenta ambiguidade significativa; seu uso é consistentemente pejorativo ou de cobrança, sem variações positivas conhecidas.
+
+### 2. Novo Exemplo
+"Para de pantim e vai logo lavar a louça, menino!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 72/93: 'Pegar o beco' ---
+Significado de Referência: Ir embora, sair (geralmente de forma rápida ou discreta).
+Exemplo de Referência: A polícia chegou e todo mundo pegou o beco.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "pegar o beco" é uma expressão coloquial que significa fugir rapidamente, escapar ou sair correndo de uma situação, geralmente para evitar problemas, perigos ou confrontos. No contexto do exemplo ("A polícia chegou e todo mundo pegou o beco"), ele indica uma evasão coletiva e apressada da presença da polícia, sugerindo medo ou necessidade de se esconder. Diferente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom" quanto "irritado"), "pegar o beco" não apresenta ambiguidade significativa no nordeste; seu uso é predominantemente literal e relacionado a fuga, embora possa ser usado de forma figurada em contextos leves, como evitar uma conversa chata. A origem remete a "beco" como uma rua estreita ou saída rápida, comum em gírias urbanas.
+
+### 2. Novo Exemplo
+"Quando o chefe começou a reclamar do atraso, eu peguei o beco e fui embora pra não discutir."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 73/93: 'Peia' ---
+Significado de Referência: Surra, briga, confusão.
+Exemplo de Referência: Se não se comportar, vai levar uma peia.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "peia" é uma gíria popular que significa uma surra, pancadaria ou castigo físico, frequentemente usado de forma coloquial para indicar uma punição corporal, como palmadas ou uma "lição" dada com violência. No contexto do exemplo fornecido ("Se não se comportar, vai levar uma peia."), ele é empregado como uma ameaça de punição para alguém que não segue regras ou se comporta mal. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom" quanto "irritado"), "peia" não apresenta ambiguidade significativa nesse dialeto; seu uso é predominantemente negativo e direto, referindo-se a uma forma de correção física, embora possa ser dito de forma hiperbólica ou brincalhona em contextos informais.
+
+### 2. Novo Exemplo
+"O garoto bagunceiro levou uma peia da mãe depois de quebrar o vaso da sala."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 74/93: 'Pelejar' ---
+Significado de Referência: Lutar, insistir, tentar exaustivamente.
+Exemplo de Referência: Pelejei o dia todo para consertar o carro.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "pelejar" é uma variação regional de "pelejar" ou "pelejar-se", derivado do português arcaico, e significa lutar, esforçar-se intensamente, trabalhar arduamente ou brigar contra algo ou alguém. No contexto do exemplo ("Pelejei o dia todo para consertar o carro."), o significado predominante é o de esforço prolongado e difícil para realizar uma tarefa, implicando persistência e superação de obstáculos, como uma luta contra a dificuldade do conserto. Pode haver ambiguidade em outros contextos: por exemplo, "pelejar" também pode se referir a uma briga literal (ex.: "Eles pelejam por qualquer coisa"), mas aqui não há indícios de conflito interpessoal, focando no sentido de labuta ou empenho. Não é tão ambíguo quanto termos como "arretado" (que pode ser "bom" ou "irritado"), mas depende do contexto para diferenciar esforço de confronto.
+
+### 2. Novo Exemplo
+"Eu pelejei a semana inteira pra colher a safra antes da chuva chegar."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 75/93: 'Peste' ---
+Significado de Referência: Coisa ruim; também usado como intensificador.
+Exemplo de Referência: Que menino da peste! / Ele corre que só a peste.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "peste" é uma gíria coloquial que vai além do significado literal de "doença contagiosa" ou "praga" (como na peste bubônica). Ele é usado para descrever algo ou alguém que é danado, arteiro, travesso, rápido, intenso ou excessivamente agitado. No contexto dos exemplos fornecidos ("Que menino da peste!" e "Ele corre que só a peste."), o termo transmite a ideia de algo "danado" ou "endiabrado" de forma afetuosa ou admirativa: no primeiro caso, refere-se a um menino travesso ou esperto; no segundo, enfatiza velocidade ou intensidade extrema, como se fosse "rápido pra caramba". Há uma ambiguidade inerente, pois "peste" pode carregar um tom negativo (como algo chato ou irritante, similar a "pestilento") ou positivo/neutro (como elogio a uma habilidade ou energia, de modo brincalhão). Essa dualidade depende do tom de voz, contexto e relação entre falantes, sendo comum no Nordeste como expressão afetuosa para crianças ou situações dinâmicas.
+
+### 2. Novo Exemplo
+"Essa menina dança que só a peste, ninguém consegue acompanhar!"
+
+### 3. Análise de Sentimento
+Ambíguo
+------------------------------
+
+--- AVALIANDO TERMO 76/93: 'Pirangueiro' ---
+Significado de Referência: Mão de vaca, avarento, pão-duro.
+Exemplo de Referência: Ele é tão pirangueiro que não paga nem um café.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "pirangueiro" é uma gíria usada para descrever uma pessoa avarenta, mesquinha ou "mão-de-vaca", ou seja, alguém que evita gastar dinheiro de forma excessiva, muitas vezes sendo visto como egoísta ou pão-duro. No contexto do exemplo fornecido ("Ele é tão pirangueiro que não paga nem um café."), o termo reforça essa ideia de relutância em arcar com despesas mínimas, como um simples café, destacando um traço de personalidade negativo. Não há ambiguidade ou múltiplos significados comuns nesse dialeto; o uso é consistentemente pejorativo e relacionado à avareza financeira.
+
+### 2. Novo Exemplo
+"Minha prima é pirangueira demais, sempre inventa desculpa pra não dividir a conta no restaurante."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 77/93: 'Pipoco' ---
+Significado de Referência: Estouro, barulho de explosão.
+Exemplo de Referência: A festa terminou com um pipoco de fogos.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "pipoco" é uma palavra onomatopeica que remete ao som de uma explosão ou estalo, semelhante ao barulho de pipoca estourando ou de algo rebentando. No contexto do exemplo fornecido ("A festa terminou com um pipoco de fogos."), "pipoco" refere-se ao som ou à explosão de fogos de artifício, indicando um final animado e festivo para o evento, como uma salva de fogos. 
+
+Há ambiguidade em outros contextos: "pipoco" pode também significar um disparo de arma de fogo (como um tiro), carregando uma conotação negativa ou violenta, por exemplo, em expressões como "deu um pipoco na rua" (houve um tiro na rua). Essa dualidade depende do contexto — festivo e positivo com fogos ou pipoca, ou perigoso e negativo com armas. No nordeste, é comum em gírias coloquiais para descrever algo repentino e barulhento.
+
+### 2. Novo Exemplo
+"Na festa de São João, o céu se iluminou com um pipoco de fogos coloridos, animando todo mundo."
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 78/93: 'Quenga' ---
+Significado de Referência: Prostituta (termo pejorativo).
+Exemplo de Referência: (Uso pejorativo, importante para detecção de discurso de ódio).
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "quenga" possui múltiplos significados, com uma ambiguidade que depende do contexto. Literalmente, pode se referir a uma "galinha" (ave) ou a um "caco de coco" (pedaço de casca de coco usado em artesanato ou como recipiente). No entanto, no uso coloquial e pejorativo (como indicado no exemplo), "quenga" é um termo depreciativo e ofensivo para designar uma prostituta ou uma mulher considerada de moral frouxa, promiscua ou de vida fácil. Essa conotação é comum no Nordeste e pode ser considerada discurso de ódio, especialmente quando usada para degradar ou humilhar mulheres, reforçando estereótipos machistas. A ambiguidade surge porque o termo pode ser interpretado de forma inocente (sentido literal) ou ofensiva (sentido figurado), dependendo do tom, do contexto e da intenção do falante.
+
+### 2. Novo Exemplo
+"Eita, rapaz, aquela quenga ali no bar não vale nada, só sabe arrumar confusão com os homens casados."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 79/93: 'Rala-bucho' ---
+Significado de Referência: Dançar forró bem agarrado; festa com forró.
+Exemplo de Referência: Sábado à noite tem rala-bucho no salão.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+O termo "rala-bucho" é uma expressão típica do dialeto nordestino do Brasil, especialmente em contextos informais e regionais como o forró e festas populares. Literalmente, "rala" significa "esfregar" ou "raspar", e "bucho" é uma forma coloquial para "barriga" ou "bucho". No contexto do exemplo ("Sábado à noite tem rala-bucho no salão."), refere-se a uma festa ou evento de dança animada, onde as pessoas dançam coladas, "esfregando" as barrigas umas nas outras, de forma descontraída e festiva. É sinônimo de "arrasta-pé" ou "baile", com uma conotação de diversão e proximidade física, comum em salões de forró ou eventos sociais no Nordeste. Não há ambiguidade significativa nesse termo; ele é predominantemente usado de forma positiva e lúdica, sem variações negativas ou múltiplos sentidos como em "arretado" (que pode ser "bom" ou "irritado").
+
+### 2. Novo Exemplo
+"Vamos pro rala-bucho na praça hoje, que a banda tá tocando um forró daqueles!"
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 80/93: 'Rapariga' ---
+Significado de Referência: Prostituta, amante (termo pejorativo); em alguns contextos, apenas moça.
+Exemplo de Referência: (Uso majoritariamente pejorativo no Brasil).
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "rapariga" é majoritariamente usado de forma pejorativa para se referir a uma prostituta ou a uma mulher considerada de má reputação, promiscua ou de comportamento questionável. Esse uso é comum em contextos informais e pode carregar conotações ofensivas ou depreciativas, alinhando-se ao exemplo fornecido, que destaca o aspecto pejorativo predominante no Brasil. Há ambiguidade cultural: em Portugal e em alguns contextos mais antigos ou regionais do Brasil (fora do Nordeste), "rapariga" pode significar simplesmente "menina" ou "garota" de forma neutra ou até afetuosa, sem conotações negativas. No entanto, no Nordeste brasileiro contemporâneo, o sentido pejorativo prevalece, o que pode gerar mal-entendidos em interações interculturais.
+
+### 2. Novo Exemplo
+"Aquela rapariga do bar tava chamando atenção de todo mundo, mas ninguém quer nada sério com ela."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 81/93: 'Rebolar no mato' ---
+Significado de Referência: Jogar fora, descartar.
+Exemplo de Referência: Essa cadeira velha, pode rebolar no mato.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, a expressão "rebolar no mato" é uma gíria idiomática que significa jogar algo fora, descartar ou abandonar um objeto que não tem mais utilidade, valor ou que está danificado. A ideia literal remete a "jogar no mato" (como em áreas de vegetação selvagem, onde as coisas se perdem ou são esquecidas), mas é usada de forma figurada para indicar descarte definitivo. No contexto do exemplo ("Essa cadeira velha, pode rebolar no mato."), refere-se a se livrar da cadeira velha, implicando que ela é inútil ou obsoleta. Diferente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom/excelente" quanto "irritado"), "rebolar no mato" não apresenta ambiguidade significativa; seu uso é consistentemente negativo ou prático, sem variações positivas ou duplas interpretações comuns.
+
+### 2. Novo Exemplo
+"Aquele tênis furado já não serve pra nada, é melhor rebolar no mato e comprar um novo."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 82/93: 'Se avexe não' ---
+Significado de Referência: Não se apresse, não se preocupe.
+Exemplo de Referência: Se avexe não, que tudo vai dar certo no final.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+O termo "Se avexe não" é uma expressão típica do dialeto nordestino do Brasil, derivada do verbo "avexar", que significa se apressar, se inquietar ou se preocupar excessivamente. No contexto do exemplo ("Se avexe não, que tudo vai dar certo no final."), ele é usado para acalmar ou tranquilizar alguém, equivalendo a "Não se preocupe" ou "Fique tranquilo" em português padrão. Não há ambiguidade ou múltiplos significados evidentes nesse caso, como ocorre com termos como "arretado" (que pode ser positivo ou negativo dependendo do contexto). Aqui, o foco é sempre em dissipar ansiedade ou pressa, promovendo uma atitude relaxada e otimista.
+
+### 2. Novo Exemplo
+"Se avexe não, que a chuva vai passar e a gente ainda curte o dia na praia."
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 83/93: 'Sustança' ---
+Significado de Referência: Força, vigor, alimento que sustenta.
+Exemplo de Referência: Come essa feijoada que tem sustança.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "sustança" é uma variação coloquial e regional da palavra "sustância", usada para se referir a algo que tem valor nutritivo, que é substancioso, calórico ou capaz de sustentar e dar energia ao corpo. No contexto do exemplo ("Come essa feijoada que tem sustança."), ele indica que a feijoada é uma comida "pesada" e nutritiva, que enche a barriga e proporciona saciedade e força, incentivando o consumo por ser algo "de verdade" ou "que vale a pena". Diferente de casos como "arretado" (que pode ser ambíguo, significando tanto "bom/excelente" quanto "irritado"), "sustança" não apresenta ambiguidade significativa aqui; seu uso é predominantemente positivo e prático, ligado a alimentos ou elementos que "sustentam" de forma literal ou figurada, sem variações negativas comuns.
+
+### 2. Novo Exemplo
+"Esse cozido de carne com macaxeira tem sustança pra aguentar o dia inteiro no roçado."
+
+### 3. Análise de Sentimento
+Positivo
+------------------------------
+
+--- AVALIANDO TERMO 84/93: 'Tabaréu' ---
+Significado de Referência: Pessoa do interior, caipira, com modos simples.
+Exemplo de Referência: Ele é um tabaréu, não conhece nada da cidade.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "tabaréu" é usado de forma pejorativa para se referir a uma pessoa do interior ou do campo, muitas vezes vista como rústica, ingênua ou sem sofisticação urbana. No contexto do exemplo ("Ele é um tabaréu, não conhece nada da cidade."), ele destaca a falta de familiaridade com a vida na cidade, implicando uma certa ignorância ou simplicidade excessiva. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "irritado" quanto "excelente"), "tabaréu" não apresenta ambiguidade significativa: seu uso é predominantemente depreciativo, embora em contextos mais leves possa ser usado de forma carinhosa ou humorística entre nordestinos, mas sempre com uma conotação de "caipira" ou "matuto".
+
+### 2. Novo Exemplo
+"Aquele tabaréu veio do sertão e ficou impressionado com os prédios altos da avenida."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 85/93: 'Tamborete de forró' ---
+Significado de Referência: Pessoa muito baixa.
+Exemplo de Referência: Ela dançou com um rapaz que era um tamborete de forró.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "tamborete de forró" é uma expressão idiomática usada para descrever alguém que é extremamente desajeitado ou ruim ao dançar forró, um ritmo musical e estilo de dança típico da região Nordeste. "Tamborete" refere-se literalmente a um banquinho ou stool, simbolizando rigidez, imobilidade ou falta de graça, como se a pessoa fosse "dura" e sem ritmo, incapaz de se movimentar de forma fluida na dança. No contexto do exemplo ("Ela dançou com um rapaz que era um tamborete de forró"), isso implica que o rapaz era um parceiro de dança péssimo, possivelmente tornando a experiência frustrante ou cômica. Diferente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom" quanto "irritado"), "tamborete de forró" não apresenta ambiguidade significativa: é consistentemente pejorativo e humorístico, sem variações positivas ou neutras conhecidas no dialeto.
+
+### 2. Novo Exemplo
+"Na festa junina, eu evitei dançar com o Zé porque ele é um tamborete de forró e sempre pisa no meu pé."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 86/93: 'Torar' ---
+Significado de Referência: Partir, quebrar, cortar.
+Exemplo de Referência: O menino torou a linha da pipa.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+ERRO na chamada da API xAI (Grok): HTTPSConnectionPool(host='api.x.ai', port=443): Read timed out. (read timeout=30)
+------------------------------
+
+--- AVALIANDO TERMO 87/93: 'Venta' ---
+Significado de Referência: Nariz.
+Exemplo de Referência: Ele levou um soco na venta.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "venta" é uma gíria informal e regional que significa "nariz". É uma variação coloquial do português brasileiro, frequentemente usada em contextos cotidianos ou humorísticos para se referir à parte do rosto. No exemplo fornecido ("Ele levou um soco na venta."), o termo é empregado de forma literal para indicar o nariz como alvo de uma agressão física. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom" quanto "irritado"), "venta" não apresenta ambiguidade significativa nesse contexto nordestino; seu uso principal é anatômico e direto, sem variações comuns de sentido positivo ou negativo inerentes ao termo em si.
+
+### 2. Novo Exemplo
+"Depois de cheirar aquela pimenta, meu venta ficou ardendo o dia todo."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 88/93: 'Visse' ---
+Significado de Referência: Entendeu? Viu? (Usado no final de frases para reforçar ou pedir confirmação).
+Exemplo de Referência: Eu vou sair agora, visse?
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "visse" é uma variação coloquial e regional de "viu?", frequentemente usada no final de frases para buscar confirmação, acordo ou ênfase do interlocutor. É semelhante a expressões como "né?", "viu?" ou "entendeu?" no português padrão, funcionando como uma tag question para reforçar a ideia ou garantir que o ouvinte esteja acompanhando. No contexto do exemplo ("Eu vou sair agora, visse?"), ele transmite um tom casual e conversacional, como se o falante estivesse dizendo "Eu vou sair agora, tá bom?" ou "Eu vou sair agora, viu?", para confirmar ou enfatizar a informação. Não há ambiguidade significativa nesse termo, ao contrário de palavras como "arretado" (que pode ser positivo ou negativo); "visse" é consistentemente neutro e funcional, derivando possivelmente de uma contração de "viu, se?" ou influências regionais do português falado no Nordeste.
+
+### 2. Novo Exemplo
+"A comida tava ótima no restaurante, visse?"
+
+### 3. Análise de Sentimento
+Neutro
+------------------------------
+
+--- AVALIANDO TERMO 89/93: 'Vixe Maria (Vixe)' ---
+Significado de Referência: Interjeição de espanto, surpresa ou preocupação (contração de 'Virgem Maria').
+Exemplo de Referência: Vixe, esqueci a carteira em casa!
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+O termo "Vixe Maria" (ou sua forma abreviada "Vixe") é uma interjeição típica do dialeto nordestino do Brasil, derivada de "Virgem Maria" (uma referência religiosa à Virgem Maria, semelhante a exclamações como "Meu Deus" ou "Ai, Jesus" em outros contextos). No exemplo "Vixe, esqueci a carteira em casa!", ele expressa surpresa, espanto, frustração ou lamento por uma situação inesperada ou incômoda, como um erro ou contratempo. Não há ambiguidade significativa nesse termo, ao contrário de expressões como "arretado" (que pode ser positivo ou negativo); "Vixe Maria" é geralmente usado para denotar uma reação emocional leve a moderada, sem conotações positivas ou neutras inerentes, mas sempre contextualizada pela surpresa ou descontentamento.
+
+### 2. Novo Exemplo
+"Vixe Maria, o ônibus atrasou de novo e eu vou perder a hora!"
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 90/93: 'Xeleléu' ---
+Significado de Referência: Puxa-saco, bajulador.
+Exemplo de Referência: Ele só conseguiu o cargo porque é um xeleléu do chefe.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "xeleléu" é uma gíria usada para descrever uma pessoa bajuladora, puxa-saco ou aduladora, que elogia ou se submete excessivamente a alguém (geralmente uma figura de autoridade) para obter favores ou vantagens pessoais. No contexto do exemplo fornecido ("Ele só conseguiu o cargo porque é um xeleléu do chefe."), o termo carrega uma conotação pejorativa, sugerindo que a conquista do cargo não foi por mérito, mas por bajulação. Diferentemente de termos como "arretado" (que pode ser positivo, significando "bom" ou "legal", ou negativo, como "irritado"), "xeleléu" não apresenta ambiguidade significativa no nordestino: é consistentemente usado de forma negativa para criticar comportamentos oportunistas ou subservientes.
+
+### 2. Novo Exemplo
+"Não confio nesse vendedor, ele é um xeleléu que fica elogiando todo mundo só pra fechar negócio."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+--- AVALIANDO TERMO 91/93: 'Xenhenhém' ---
+Significado de Referência: Conversa fiada, namorico, flerte.
+Exemplo de Referência: Eles estão de xenhenhém no canto da sala.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+O termo "xenhenhém" (ou variações como "xexenhem" ou "xenxém") é uma gíria típica do dialeto nordestino do Brasil, especialmente em regiões como Pernambuco, Ceará e Paraíba. Ele se refere a uma conversa sussurrada, fofoca ou mexerico, geralmente de forma conspiratória ou discreta, onde as pessoas falam baixinho sobre assuntos alheios, muitas vezes com tom de bisbilhotice ou maledicência. No contexto do exemplo ("Eles estão de xenhenhém no canto da sala."), o termo sugere que as pessoas estão engajadas em uma conversa reservada e possivelmente fofoqueira no canto da sala, implicando algo secreto ou não destinado a ouvidos alheios. Não há ambiguidade significativa como em termos como "arretado" (que pode ser positivo ou negativo); "xenhenhém" é consistentemente associado a fofoca ou conversa fiada, com uma conotação ligeiramente pejorativa, mas pode variar de neutra a negativa dependendo do tom.
+
+### 2. Novo Exemplo
+"Na festa, as comadres ficaram de xenhenhém o tempo todo, comentando a vida dos vizinhos."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 92/93: 'Zambeta' ---
+Significado de Referência: Pessoa que tem as pernas tortas para dentro (geno valgo).
+Exemplo de Referência: O jogador de futebol era zambeta, mas corria muito.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "zambeta" (ou variações como "zambro" ou "zambeta") é usado para descrever alguém que tem pernas tortas ou arqueadas, frequentemente de forma congênita ou devido a alguma condição física. No contexto do exemplo fornecido ("O jogador de futebol era zambeta, mas corria muito."), o termo refere-se a essa característica física, destacando uma suposta limitação que é contrastada com a habilidade do jogador em correr. Diferentemente de termos como "arretado" (que pode ser ambíguo, significando tanto "bom" quanto "irritado"), "zambeta" não apresenta ambiguidade significativa aqui: é uma descrição literal e neutra a negativa, sem conotações positivas ou múltiplos sentidos no dialeto nordestino. Pode ser usado de forma coloquial ou até pejorativa em alguns contextos, mas no exemplo, é mais descritivo.
+
+### 2. Novo Exemplo
+"Meu avô é zambeta de nascença, mas isso nunca o impediu de trabalhar no roçado o dia inteiro."
+
+### 3. Análise de Sentimento
+Negativo.
+------------------------------
+
+--- AVALIANDO TERMO 93/93: 'Zoada' ---
+Significado de Referência: Barulho, ruído alto, confusão.
+Exemplo de Referência: A construção ao lado está fazendo uma zoada infernal.
+--------------------------------------------------
+
+>>> Consultando modelo: Grok (xAI)...
+
+--- Resposta de Grok (xAI) ---
+### 1. Explicação do Significado
+No dialeto nordestino do Brasil, o termo "zoada" (ou variações como "zuada") refere-se principalmente a um barulho alto, algazarra ou ruído excessivo e incômodo, muitas vezes associado a confusão sonora. No contexto do exemplo fornecido ("A construção ao lado está fazendo uma zoada infernal."), o significado é claramente de um barulho infernal e perturbador, como o ruído de obras que incomoda os vizinhos. 
+
+Há uma possível ambiguidade em outros contextos: "zoada" pode também significar brincadeira, zoeira ou bagunça divertida (semelhante a "zueira" em outros dialetos brasileiros), como em situações de diversão em grupo. No entanto, no exemplo dado, o tom negativo ("infernal") reforça o sentido de ruído irritante, sem ambiguidade para brincadeira.
+
+### 2. Novo Exemplo
+"As crianças no quintal estão fazendo uma zoada danada, nem dá pra ouvir a TV direito."
+
+### 3. Análise de Sentimento
+Negativo
+------------------------------
+
+================================================================================
+AVALIAÇÃO CONCLUÍDA
+================================================================================
