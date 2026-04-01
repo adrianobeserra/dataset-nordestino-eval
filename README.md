@@ -7,6 +7,7 @@ Os modelos analisados incluem:
 - **Google Gemini Flash**
 - **Grok (xAI)**
 - **meta-llama/Llama-3.2-1B-Instruct**
+- **Tucano**
 
 ## Estrutura do Projeto
 
